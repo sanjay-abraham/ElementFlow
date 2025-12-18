@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+matplotlib
+pm4py
+langchain
+faiss-cpu

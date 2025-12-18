@@ -1,0 +1,1480 @@
+Case_ID,Process_Step,Timestamp,Shift,Machine_ID,Operator_ID,Temperature_C,Press_Pressure_MPa,Defect_Type,Rework_Flag
+Batch-1,Magnetization,2025-01-04 18:21:00,B,Line-3,OP-01,,,None,0
+Batch-1,Packaging,2025-01-04 18:55:00,B,Line-4,OP-07,,,None,1
+Batch-1,Powder Preparation,2025-01-04 19:01:00,A,Line-4,OP-14,,,Dimensional Error,0
+Batch-1,Sintering,2025-01-04 19:11:00,A,Line-4,OP-05,1121.37,,Cracks,0
+Batch-1,Coating,2025-01-04 19:30:00,B,Line-2,OP-20,,,None,0
+Batch-1,Pressing,2025-01-04 19:51:00,C,Line-3,OP-10,,89.81,None,0
+Batch-1,Final Inspection,2025-01-04 20:01:00,A,Line-3,OP-12,,,None,0
+Batch-1,Raw Material Inspection,2025-01-04 20:09:00,A,Line-3,OP-08,,,Surface Defect,0
+Batch-1,Machining,2025-01-04 20:17:00,A,Line-3,OP-06,,,None,0
+Batch-2,Coating,2025-01-01 08:29:00,C,Line-3,OP-15,,,None,0
+Batch-2,Final Inspection,2025-01-01 08:41:00,B,Line-4,OP-18,,,None,0
+Batch-2,Raw Material Inspection,2025-01-01 09:05:00,B,Line-1,OP-08,,,None,0
+Batch-2,Packaging,2025-01-01 09:28:00,B,Line-4,OP-17,,,None,0
+Batch-2,Sintering,2025-01-01 09:43:00,B,Line-1,OP-02,1104.08,,None,0
+Batch-2,Powder Preparation,2025-01-01 10:21:00,A,Line-1,OP-09,,,None,0
+Batch-2,Machining,2025-01-01 10:56:00,B,Line-2,OP-08,,,None,0
+Batch-2,Magnetization,2025-01-01 11:22:00,A,Line-4,OP-17,,,None,0
+Batch-3,Machining,2025-01-02 03:15:00,B,Line-1,OP-03,,,None,0
+Batch-3,Packaging,2025-01-02 03:58:00,C,Line-2,OP-08,,,None,0
+Batch-3,Magnetization,2025-01-02 04:05:00,C,Line-3,OP-18,,,None,0
+Batch-3,Powder Preparation,2025-01-02 04:45:00,A,Line-1,OP-10,,,None,0
+Batch-3,Raw Material Inspection,2025-01-02 04:59:00,B,Line-3,OP-07,,,None,0
+Batch-3,Final Inspection,2025-01-02 05:33:00,B,Line-1,OP-05,,,None,0
+Batch-3,Sintering,2025-01-02 05:52:00,A,Line-1,OP-18,1176.45,,None,0
+Batch-3,Coating,2025-01-02 06:13:00,A,Line-2,OP-13,,,None,0
+Batch-3,Pressing,2025-01-02 06:47:00,B,Line-1,OP-01,,97.41,None,0
+Batch-4,Final Inspection,2025-01-03 08:01:00,B,Line-2,OP-16,,,None,0
+Batch-4,Pressing,2025-01-03 08:31:00,C,Line-3,OP-08,,105.79,None,0
+Batch-4,Powder Preparation,2025-01-03 09:15:00,A,Line-2,OP-02,,,None,0
+Batch-4,Coating,2025-01-03 09:40:00,C,Line-4,OP-12,,,None,0
+Batch-4,Machining,2025-01-03 09:49:00,B,Line-2,OP-03,,,None,0
+Batch-4,Raw Material Inspection,2025-01-03 09:59:00,C,Line-3,OP-18,,,Low Magnetic Strength,0
+Batch-4,Sintering,2025-01-03 10:21:00,C,Line-1,OP-11,1059.77,,Dimensional Error,0
+Batch-4,Magnetization,2025-01-03 10:41:00,C,Line-4,OP-06,,,Surface Defect,0
+Batch-4,Packaging,2025-01-03 11:10:00,B,Line-2,OP-03,,,None,1
+Batch-5,Magnetization,2025-01-03 23:24:00,A,Line-4,OP-09,,,None,0
+Batch-5,Pressing,2025-01-03 23:46:00,A,Line-2,OP-02,,95.88,None,0
+Batch-5,Powder Preparation,2025-01-04 00:22:00,B,Line-2,OP-05,,,None,0
+Batch-5,Final Inspection,2025-01-04 00:47:00,B,Line-2,OP-17,,,None,0
+Batch-5,Machining,2025-01-04 01:15:00,A,Line-1,OP-07,,,Low Magnetic Strength,0
+Batch-5,Sintering,2025-01-04 01:53:00,C,Line-3,OP-14,1015.23,,None,0
+Batch-5,Packaging,2025-01-04 02:27:00,A,Line-2,OP-15,,,Low Magnetic Strength,1
+Batch-5,Raw Material Inspection,2025-01-04 02:54:00,B,Line-1,OP-02,,,Cracks,1
+Batch-5,Coating,2025-01-04 03:04:00,B,Line-1,OP-18,,,None,0
+Batch-6,Machining,2025-01-03 03:55:00,B,Line-1,OP-02,,,None,0
+Batch-6,Coating,2025-01-03 04:03:00,B,Line-1,OP-12,,,None,0
+Batch-6,Powder Preparation,2025-01-03 04:40:00,C,Line-2,OP-05,,,Surface Defect,1
+Batch-6,Sintering,2025-01-03 05:11:00,C,Line-4,OP-01,1037.31,,None,0
+Batch-6,Pressing,2025-01-03 05:51:00,C,Line-4,OP-06,,98.86,None,1
+Batch-6,Raw Material Inspection,2025-01-03 06:04:00,B,Line-2,OP-13,,,None,0
+Batch-6,Magnetization,2025-01-03 06:09:00,B,Line-2,OP-20,,,None,0
+Batch-6,Packaging,2025-01-03 06:53:00,A,Line-1,OP-05,,,None,0
+Batch-7,Coating,2025-01-03 13:09:00,C,Line-1,OP-20,,,None,0
+Batch-7,Final Inspection,2025-01-03 13:46:00,A,Line-4,OP-17,,,Cracks,0
+Batch-7,Packaging,2025-01-03 14:27:00,A,Line-1,OP-14,,,None,0
+Batch-7,Pressing,2025-01-03 15:05:00,C,Line-1,OP-06,,84.06,None,0
+Batch-7,Powder Preparation,2025-01-03 15:13:00,C,Line-4,OP-07,,,Cracks,0
+Batch-7,Raw Material Inspection,2025-01-03 15:45:00,B,Line-2,OP-17,,,None,0
+Batch-7,Magnetization,2025-01-03 16:09:00,B,Line-2,OP-04,,,None,0
+Batch-7,Sintering,2025-01-03 16:24:00,B,Line-1,OP-14,1013.88,,None,0
+Batch-7,Machining,2025-01-03 16:41:00,A,Line-2,OP-04,,,Cracks,0
+Batch-8,Final Inspection,2025-01-03 14:00:00,B,Line-1,OP-17,,,Dimensional Error,0
+Batch-8,Powder Preparation,2025-01-03 14:40:00,C,Line-2,OP-03,,,Surface Defect,0
+Batch-8,Sintering,2025-01-03 15:15:00,C,Line-1,OP-11,1028.89,,Cracks,0
+Batch-8,Magnetization,2025-01-03 15:55:00,C,Line-3,OP-03,,,None,1
+Batch-8,Coating,2025-01-03 16:06:00,A,Line-2,OP-20,,,None,0
+Batch-8,Raw Material Inspection,2025-01-03 16:40:00,A,Line-3,OP-08,,,Low Magnetic Strength,0
+Batch-9,Raw Material Inspection,2025-01-01 20:56:00,C,Line-1,OP-05,,,None,1
+Batch-9,Pressing,2025-01-01 21:16:00,A,Line-2,OP-11,,82.32,None,0
+Batch-9,Magnetization,2025-01-01 21:34:00,A,Line-4,OP-05,,,None,0
+Batch-9,Powder Preparation,2025-01-01 21:44:00,C,Line-2,OP-15,,,None,0
+Batch-9,Sintering,2025-01-01 22:08:00,A,Line-4,OP-02,1063.34,,Surface Defect,0
+Batch-9,Coating,2025-01-01 22:49:00,B,Line-1,OP-14,,,None,0
+Batch-9,Final Inspection,2025-01-01 23:02:00,C,Line-2,OP-13,,,None,0
+Batch-10,Pressing,2025-01-02 01:56:00,B,Line-3,OP-17,,90.19,Low Magnetic Strength,0
+Batch-10,Coating,2025-01-02 02:23:00,C,Line-4,OP-18,,,None,0
+Batch-10,Sintering,2025-01-02 03:05:00,A,Line-1,OP-02,1170.96,,None,0
+Batch-10,Packaging,2025-01-02 03:45:00,B,Line-1,OP-15,,,Low Magnetic Strength,0
+Batch-10,Powder Preparation,2025-01-02 04:19:00,C,Line-4,OP-12,,,None,0
+Batch-10,Final Inspection,2025-01-02 04:58:00,A,Line-4,OP-12,,,Low Magnetic Strength,1
+Batch-10,Machining,2025-01-02 05:07:00,A,Line-1,OP-04,,,Low Magnetic Strength,0
+Batch-10,Raw Material Inspection,2025-01-02 05:25:00,C,Line-4,OP-17,,,None,0
+Batch-10,Magnetization,2025-01-02 06:05:00,C,Line-2,OP-11,,,None,0
+Batch-11,Powder Preparation,2025-01-01 21:04:00,A,Line-1,OP-11,,,None,0
+Batch-11,Coating,2025-01-01 21:33:00,B,Line-3,OP-16,,,None,0
+Batch-11,Packaging,2025-01-01 21:58:00,A,Line-2,OP-19,,,Low Magnetic Strength,0
+Batch-11,Magnetization,2025-01-01 22:41:00,A,Line-1,OP-05,,,Surface Defect,0
+Batch-11,Raw Material Inspection,2025-01-01 23:07:00,B,Line-1,OP-03,,,Low Magnetic Strength,0
+Batch-11,Final Inspection,2025-01-01 23:24:00,B,Line-1,OP-07,,,None,0
+Batch-12,Sintering,2025-01-02 00:20:00,B,Line-3,OP-09,985.32,,None,0
+Batch-12,Powder Preparation,2025-01-02 00:29:00,A,Line-1,OP-12,,,Cracks,0
+Batch-12,Packaging,2025-01-02 01:07:00,C,Line-4,OP-07,,,None,0
+Batch-12,Final Inspection,2025-01-02 01:43:00,B,Line-2,OP-14,,,None,0
+Batch-12,Magnetization,2025-01-02 02:16:00,B,Line-4,OP-09,,,None,0
+Batch-12,Coating,2025-01-02 02:48:00,B,Line-1,OP-20,,,None,0
+Batch-12,Raw Material Inspection,2025-01-02 02:59:00,A,Line-1,OP-07,,,None,0
+Batch-13,Packaging,2025-01-04 09:31:00,A,Line-3,OP-02,,,None,0
+Batch-13,Powder Preparation,2025-01-04 10:06:00,C,Line-1,OP-06,,,None,0
+Batch-13,Pressing,2025-01-04 10:40:00,C,Line-1,OP-18,,116.14,Surface Defect,0
+Batch-13,Raw Material Inspection,2025-01-04 10:48:00,B,Line-4,OP-05,,,None,1
+Batch-13,Sintering,2025-01-04 11:02:00,C,Line-2,OP-01,900.72,,None,0
+Batch-13,Magnetization,2025-01-04 11:16:00,B,Line-4,OP-08,,,None,1
+Batch-13,Machining,2025-01-04 11:32:00,A,Line-4,OP-07,,,None,0
+Batch-13,Final Inspection,2025-01-04 11:55:00,C,Line-3,OP-16,,,Low Magnetic Strength,1
+Batch-14,Packaging,2025-01-01 12:28:00,A,Line-2,OP-14,,,Cracks,0
+Batch-14,Sintering,2025-01-01 13:12:00,A,Line-1,OP-07,933.69,,None,1
+Batch-14,Coating,2025-01-01 13:56:00,B,Line-2,OP-16,,,None,0
+Batch-14,Final Inspection,2025-01-01 14:16:00,B,Line-3,OP-05,,,None,0
+Batch-14,Machining,2025-01-01 14:44:00,A,Line-1,OP-04,,,None,0
+Batch-14,Powder Preparation,2025-01-01 15:23:00,B,Line-3,OP-18,,,None,1
+Batch-14,Magnetization,2025-01-01 16:02:00,A,Line-2,OP-13,,,Surface Defect,0
+Batch-14,Pressing,2025-01-01 16:09:00,B,Line-3,OP-06,,92.63,None,0
+Batch-15,Powder Preparation,2025-01-03 23:27:00,A,Line-1,OP-06,,,None,0
+Batch-15,Machining,2025-01-03 23:52:00,C,Line-1,OP-17,,,Cracks,1
+Batch-15,Sintering,2025-01-04 00:15:00,B,Line-3,OP-17,1022.12,,Dimensional Error,0
+Batch-15,Final Inspection,2025-01-04 00:47:00,C,Line-2,OP-07,,,None,0
+Batch-15,Packaging,2025-01-04 01:32:00,C,Line-3,OP-03,,,None,1
+Batch-15,Coating,2025-01-04 02:10:00,B,Line-3,OP-17,,,None,0
+Batch-16,Powder Preparation,2025-01-01 21:51:00,C,Line-2,OP-09,,,None,0
+Batch-16,Raw Material Inspection,2025-01-01 22:00:00,B,Line-1,OP-14,,,None,0
+Batch-16,Magnetization,2025-01-01 22:32:00,A,Line-3,OP-19,,,None,0
+Batch-16,Coating,2025-01-01 22:44:00,A,Line-1,OP-06,,,None,0
+Batch-16,Final Inspection,2025-01-01 22:49:00,A,Line-4,OP-08,,,None,0
+Batch-16,Packaging,2025-01-01 23:14:00,A,Line-2,OP-08,,,Dimensional Error,0
+Batch-16,Machining,2025-01-01 23:56:00,C,Line-2,OP-10,,,Low Magnetic Strength,0
+Batch-16,Sintering,2025-01-02 00:34:00,B,Line-3,OP-09,1092.61,,None,0
+Batch-17,Magnetization,2025-01-02 17:01:00,B,Line-3,OP-07,,,None,0
+Batch-17,Raw Material Inspection,2025-01-02 17:27:00,B,Line-2,OP-06,,,Low Magnetic Strength,0
+Batch-17,Final Inspection,2025-01-02 18:11:00,C,Line-2,OP-04,,,None,0
+Batch-17,Powder Preparation,2025-01-02 18:25:00,A,Line-2,OP-06,,,Dimensional Error,0
+Batch-17,Pressing,2025-01-02 18:37:00,B,Line-3,OP-02,,119.1,Dimensional Error,0
+Batch-17,Machining,2025-01-02 18:53:00,C,Line-4,OP-10,,,None,0
+Batch-17,Packaging,2025-01-02 19:31:00,A,Line-1,OP-02,,,None,0
+Batch-18,Magnetization,2025-01-02 08:17:00,B,Line-4,OP-15,,,None,0
+Batch-18,Final Inspection,2025-01-02 08:37:00,A,Line-2,OP-10,,,None,0
+Batch-18,Pressing,2025-01-02 09:05:00,A,Line-4,OP-06,,85.35,Low Magnetic Strength,1
+Batch-18,Raw Material Inspection,2025-01-02 09:30:00,B,Line-4,OP-19,,,None,0
+Batch-18,Packaging,2025-01-02 10:06:00,C,Line-1,OP-13,,,None,0
+Batch-18,Machining,2025-01-02 10:29:00,C,Line-4,OP-05,,,None,0
+Batch-18,Coating,2025-01-02 10:37:00,A,Line-4,OP-19,,,None,0
+Batch-18,Powder Preparation,2025-01-02 11:19:00,B,Line-1,OP-06,,,Low Magnetic Strength,1
+Batch-18,Sintering,2025-01-02 11:42:00,C,Line-2,OP-14,1014.26,,None,0
+Batch-19,Pressing,2025-01-02 10:25:00,A,Line-1,OP-17,,93.95,None,0
+Batch-19,Powder Preparation,2025-01-02 10:37:00,B,Line-1,OP-03,,,None,0
+Batch-19,Magnetization,2025-01-02 10:42:00,A,Line-1,OP-01,,,Cracks,0
+Batch-19,Machining,2025-01-02 11:06:00,A,Line-3,OP-20,,,None,0
+Batch-19,Sintering,2025-01-02 11:29:00,C,Line-3,OP-06,1059.94,,Cracks,0
+Batch-19,Packaging,2025-01-02 11:54:00,B,Line-1,OP-05,,,Cracks,0
+Batch-20,Sintering,2025-01-03 13:24:00,C,Line-2,OP-03,1194.21,,Dimensional Error,0
+Batch-20,Pressing,2025-01-03 13:55:00,C,Line-3,OP-20,,98.24,None,0
+Batch-20,Magnetization,2025-01-03 14:35:00,A,Line-3,OP-03,,,Surface Defect,0
+Batch-20,Packaging,2025-01-03 14:49:00,B,Line-2,OP-10,,,None,0
+Batch-20,Powder Preparation,2025-01-03 15:14:00,B,Line-2,OP-01,,,None,0
+Batch-20,Raw Material Inspection,2025-01-03 15:37:00,C,Line-2,OP-07,,,Cracks,1
+Batch-20,Coating,2025-01-03 15:52:00,A,Line-2,OP-11,,,Cracks,1
+Batch-20,Final Inspection,2025-01-03 16:25:00,A,Line-1,OP-13,,,Surface Defect,0
+Batch-21,Powder Preparation,2025-01-04 13:10:00,C,Line-3,OP-07,,,None,0
+Batch-21,Final Inspection,2025-01-04 13:39:00,A,Line-2,OP-19,,,None,0
+Batch-21,Magnetization,2025-01-04 14:08:00,B,Line-4,OP-03,,,Surface Defect,0
+Batch-21,Pressing,2025-01-04 14:51:00,A,Line-4,OP-03,,109.95,None,0
+Batch-21,Raw Material Inspection,2025-01-04 15:34:00,B,Line-3,OP-01,,,Cracks,0
+Batch-21,Sintering,2025-01-04 16:11:00,A,Line-2,OP-13,1155.41,,None,0
+Batch-22,Pressing,2025-01-01 15:26:00,C,Line-4,OP-03,,118.21,None,0
+Batch-22,Final Inspection,2025-01-01 15:42:00,C,Line-1,OP-08,,,Low Magnetic Strength,0
+Batch-22,Machining,2025-01-01 16:04:00,B,Line-4,OP-18,,,Surface Defect,1
+Batch-22,Sintering,2025-01-01 16:29:00,C,Line-4,OP-06,1022.82,,None,0
+Batch-22,Powder Preparation,2025-01-01 16:59:00,C,Line-3,OP-01,,,None,1
+Batch-22,Raw Material Inspection,2025-01-01 17:37:00,C,Line-4,OP-19,,,None,0
+Batch-22,Packaging,2025-01-01 18:09:00,A,Line-1,OP-19,,,None,0
+Batch-23,Coating,2025-01-03 11:29:00,B,Line-2,OP-18,,,None,0
+Batch-23,Pressing,2025-01-03 11:59:00,A,Line-3,OP-14,,114.0,Low Magnetic Strength,0
+Batch-23,Final Inspection,2025-01-03 12:20:00,B,Line-1,OP-12,,,None,0
+Batch-23,Powder Preparation,2025-01-03 12:58:00,C,Line-3,OP-03,,,None,0
+Batch-23,Sintering,2025-01-03 13:03:00,A,Line-3,OP-17,954.63,,None,0
+Batch-23,Packaging,2025-01-03 13:08:00,B,Line-1,OP-17,,,None,1
+Batch-23,Raw Material Inspection,2025-01-03 13:31:00,A,Line-1,OP-01,,,None,0
+Batch-23,Magnetization,2025-01-03 14:15:00,B,Line-2,OP-08,,,Cracks,0
+Batch-23,Machining,2025-01-03 14:21:00,B,Line-2,OP-16,,,None,0
+Batch-24,Machining,2025-01-03 13:15:00,A,Line-1,OP-10,,,None,0
+Batch-24,Sintering,2025-01-03 13:37:00,B,Line-1,OP-03,1032.67,,Surface Defect,1
+Batch-24,Raw Material Inspection,2025-01-03 14:08:00,C,Line-2,OP-01,,,None,0
+Batch-24,Packaging,2025-01-03 14:33:00,A,Line-1,OP-04,,,None,0
+Batch-24,Magnetization,2025-01-03 14:45:00,B,Line-1,OP-02,,,Cracks,0
+Batch-24,Pressing,2025-01-03 14:54:00,A,Line-4,OP-03,,100.1,Low Magnetic Strength,0
+Batch-24,Final Inspection,2025-01-03 15:24:00,B,Line-2,OP-04,,,Cracks,1
+Batch-25,Magnetization,2025-01-02 03:08:00,C,Line-1,OP-02,,,None,0
+Batch-25,Pressing,2025-01-02 03:35:00,B,Line-1,OP-06,,109.7,None,0
+Batch-25,Powder Preparation,2025-01-02 04:12:00,A,Line-3,OP-03,,,None,0
+Batch-25,Raw Material Inspection,2025-01-02 04:40:00,A,Line-3,OP-12,,,None,0
+Batch-25,Machining,2025-01-02 05:12:00,C,Line-2,OP-10,,,None,0
+Batch-25,Packaging,2025-01-02 05:34:00,A,Line-3,OP-11,,,None,0
+Batch-25,Coating,2025-01-02 06:06:00,B,Line-3,OP-07,,,None,0
+Batch-25,Sintering,2025-01-02 06:43:00,C,Line-1,OP-09,996.78,,None,0
+Batch-25,Final Inspection,2025-01-02 07:10:00,C,Line-3,OP-07,,,Dimensional Error,1
+Batch-26,Packaging,2025-01-04 04:26:00,B,Line-2,OP-18,,,None,0
+Batch-26,Magnetization,2025-01-04 04:54:00,A,Line-4,OP-12,,,Cracks,0
+Batch-26,Machining,2025-01-04 05:09:00,B,Line-1,OP-13,,,None,0
+Batch-26,Final Inspection,2025-01-04 05:47:00,A,Line-1,OP-13,,,Cracks,1
+Batch-26,Pressing,2025-01-04 05:58:00,A,Line-2,OP-19,,93.63,None,0
+Batch-26,Powder Preparation,2025-01-04 06:43:00,A,Line-4,OP-08,,,None,0
+Batch-26,Coating,2025-01-04 07:12:00,B,Line-3,OP-20,,,Cracks,0
+Batch-27,Coating,2025-01-02 03:54:00,B,Line-4,OP-16,,,None,0
+Batch-27,Raw Material Inspection,2025-01-02 04:10:00,A,Line-3,OP-03,,,None,0
+Batch-27,Machining,2025-01-02 04:24:00,B,Line-3,OP-05,,,None,1
+Batch-27,Pressing,2025-01-02 04:31:00,B,Line-4,OP-16,,113.65,None,0
+Batch-27,Packaging,2025-01-02 04:36:00,B,Line-2,OP-14,,,None,1
+Batch-27,Powder Preparation,2025-01-02 05:21:00,A,Line-1,OP-08,,,None,1
+Batch-27,Magnetization,2025-01-02 05:58:00,B,Line-4,OP-12,,,None,0
+Batch-27,Final Inspection,2025-01-02 06:18:00,C,Line-2,OP-12,,,None,0
+Batch-28,Coating,2025-01-01 16:52:00,C,Line-3,OP-02,,,None,0
+Batch-28,Packaging,2025-01-01 17:31:00,A,Line-4,OP-20,,,Dimensional Error,0
+Batch-28,Magnetization,2025-01-01 18:04:00,C,Line-4,OP-01,,,None,1
+Batch-28,Raw Material Inspection,2025-01-01 18:25:00,C,Line-2,OP-02,,,None,0
+Batch-28,Sintering,2025-01-01 18:41:00,A,Line-1,OP-02,1004.8,,None,0
+Batch-28,Pressing,2025-01-01 18:52:00,A,Line-4,OP-16,,99.39,None,0
+Batch-28,Final Inspection,2025-01-01 19:16:00,C,Line-2,OP-16,,,Dimensional Error,0
+Batch-28,Powder Preparation,2025-01-01 19:37:00,A,Line-4,OP-15,,,None,1
+Batch-29,Coating,2025-01-01 15:03:00,C,Line-3,OP-16,,,None,0
+Batch-29,Machining,2025-01-01 15:31:00,B,Line-2,OP-01,,,None,0
+Batch-29,Raw Material Inspection,2025-01-01 15:50:00,A,Line-1,OP-13,,,Low Magnetic Strength,0
+Batch-29,Pressing,2025-01-01 16:21:00,A,Line-3,OP-03,,107.98,Cracks,0
+Batch-29,Packaging,2025-01-01 16:57:00,A,Line-2,OP-10,,,None,0
+Batch-29,Magnetization,2025-01-01 17:17:00,C,Line-1,OP-12,,,None,0
+Batch-29,Sintering,2025-01-01 17:52:00,C,Line-3,OP-13,954.68,,None,0
+Batch-30,Coating,2025-01-03 11:14:00,C,Line-3,OP-10,,,None,1
+Batch-30,Pressing,2025-01-03 11:49:00,C,Line-1,OP-14,,114.12,None,1
+Batch-30,Magnetization,2025-01-03 11:58:00,B,Line-3,OP-11,,,Dimensional Error,1
+Batch-30,Packaging,2025-01-03 12:38:00,B,Line-1,OP-09,,,None,1
+Batch-30,Raw Material Inspection,2025-01-03 13:16:00,C,Line-3,OP-04,,,None,0
+Batch-30,Sintering,2025-01-03 13:55:00,B,Line-2,OP-13,1042.96,,None,0
+Batch-30,Powder Preparation,2025-01-03 14:36:00,A,Line-4,OP-08,,,None,0
+Batch-30,Machining,2025-01-03 14:57:00,B,Line-2,OP-10,,,None,0
+Batch-31,Packaging,2025-01-04 15:06:00,B,Line-2,OP-09,,,Low Magnetic Strength,0
+Batch-31,Magnetization,2025-01-04 15:23:00,C,Line-3,OP-09,,,Cracks,0
+Batch-31,Pressing,2025-01-04 15:34:00,C,Line-4,OP-20,,82.13,None,0
+Batch-31,Raw Material Inspection,2025-01-04 15:50:00,C,Line-2,OP-08,,,None,0
+Batch-31,Coating,2025-01-04 16:00:00,A,Line-1,OP-15,,,Low Magnetic Strength,0
+Batch-31,Sintering,2025-01-04 16:06:00,A,Line-1,OP-02,1055.7,,None,0
+Batch-31,Final Inspection,2025-01-04 16:25:00,A,Line-2,OP-11,,,None,0
+Batch-32,Packaging,2025-01-03 08:20:00,A,Line-2,OP-18,,,None,0
+Batch-32,Machining,2025-01-03 08:39:00,C,Line-2,OP-20,,,None,0
+Batch-32,Powder Preparation,2025-01-03 09:10:00,A,Line-3,OP-12,,,None,0
+Batch-32,Coating,2025-01-03 09:33:00,A,Line-3,OP-12,,,None,0
+Batch-32,Raw Material Inspection,2025-01-03 10:09:00,A,Line-1,OP-17,,,None,0
+Batch-32,Pressing,2025-01-03 10:14:00,B,Line-2,OP-16,,86.16,None,0
+Batch-32,Final Inspection,2025-01-03 10:38:00,C,Line-2,OP-16,,,None,0
+Batch-33,Sintering,2025-01-03 02:58:00,A,Line-1,OP-07,1065.22,,None,0
+Batch-33,Packaging,2025-01-03 03:22:00,C,Line-3,OP-12,,,None,1
+Batch-33,Magnetization,2025-01-03 04:03:00,A,Line-1,OP-15,,,None,0
+Batch-33,Final Inspection,2025-01-03 04:26:00,B,Line-3,OP-20,,,None,0
+Batch-33,Coating,2025-01-03 04:42:00,A,Line-3,OP-16,,,None,0
+Batch-33,Machining,2025-01-03 05:11:00,A,Line-4,OP-04,,,Cracks,0
+Batch-33,Powder Preparation,2025-01-03 05:27:00,C,Line-3,OP-07,,,None,0
+Batch-33,Raw Material Inspection,2025-01-03 05:45:00,B,Line-3,OP-02,,,None,0
+Batch-33,Pressing,2025-01-03 06:29:00,A,Line-2,OP-08,,85.56,None,0
+Batch-34,Powder Preparation,2025-01-03 10:57:00,A,Line-3,OP-09,,,None,0
+Batch-34,Raw Material Inspection,2025-01-03 11:30:00,A,Line-3,OP-20,,,None,0
+Batch-34,Magnetization,2025-01-03 12:09:00,B,Line-3,OP-14,,,Cracks,0
+Batch-34,Final Inspection,2025-01-03 12:49:00,B,Line-3,OP-07,,,None,0
+Batch-34,Packaging,2025-01-03 13:03:00,B,Line-2,OP-01,,,None,0
+Batch-34,Sintering,2025-01-03 13:42:00,C,Line-4,OP-11,1108.67,,None,0
+Batch-34,Coating,2025-01-03 14:10:00,C,Line-1,OP-08,,,None,0
+Batch-35,Coating,2025-01-02 17:55:00,B,Line-3,OP-03,,,Dimensional Error,0
+Batch-35,Pressing,2025-01-02 18:09:00,B,Line-4,OP-20,,117.54,None,0
+Batch-35,Final Inspection,2025-01-02 18:36:00,A,Line-1,OP-01,,,None,0
+Batch-35,Machining,2025-01-02 19:18:00,A,Line-4,OP-09,,,Dimensional Error,0
+Batch-35,Magnetization,2025-01-02 19:54:00,B,Line-2,OP-05,,,Cracks,1
+Batch-35,Sintering,2025-01-02 20:16:00,C,Line-1,OP-20,931.97,,None,0
+Batch-35,Packaging,2025-01-02 20:50:00,A,Line-2,OP-11,,,None,0
+Batch-35,Powder Preparation,2025-01-02 21:18:00,C,Line-1,OP-16,,,None,0
+Batch-36,Machining,2025-01-02 18:12:00,B,Line-2,OP-12,,,Low Magnetic Strength,1
+Batch-36,Raw Material Inspection,2025-01-02 18:19:00,A,Line-2,OP-08,,,None,0
+Batch-36,Magnetization,2025-01-02 18:24:00,A,Line-1,OP-09,,,Dimensional Error,0
+Batch-36,Final Inspection,2025-01-02 18:38:00,A,Line-4,OP-01,,,None,1
+Batch-36,Pressing,2025-01-02 19:03:00,A,Line-3,OP-18,,102.74,Dimensional Error,0
+Batch-36,Packaging,2025-01-02 19:33:00,A,Line-2,OP-14,,,Low Magnetic Strength,0
+Batch-36,Powder Preparation,2025-01-02 19:39:00,B,Line-2,OP-12,,,None,0
+Batch-37,Powder Preparation,2025-01-03 01:59:00,A,Line-2,OP-05,,,None,0
+Batch-37,Final Inspection,2025-01-03 02:24:00,A,Line-1,OP-02,,,Cracks,0
+Batch-37,Pressing,2025-01-03 03:03:00,C,Line-2,OP-01,,89.24,None,0
+Batch-37,Packaging,2025-01-03 03:32:00,A,Line-1,OP-14,,,None,0
+Batch-37,Machining,2025-01-03 03:51:00,B,Line-2,OP-14,,,None,0
+Batch-37,Coating,2025-01-03 04:06:00,C,Line-3,OP-15,,,None,0
+Batch-38,Packaging,2025-01-02 09:23:00,A,Line-4,OP-19,,,None,0
+Batch-38,Magnetization,2025-01-02 09:34:00,C,Line-1,OP-05,,,None,0
+Batch-38,Final Inspection,2025-01-02 10:13:00,B,Line-3,OP-09,,,None,0
+Batch-38,Raw Material Inspection,2025-01-02 10:52:00,B,Line-2,OP-08,,,None,0
+Batch-38,Machining,2025-01-02 10:59:00,B,Line-2,OP-09,,,Dimensional Error,0
+Batch-38,Sintering,2025-01-02 11:15:00,A,Line-1,OP-19,1153.17,,Surface Defect,0
+Batch-38,Powder Preparation,2025-01-02 11:42:00,B,Line-4,OP-10,,,None,1
+Batch-38,Pressing,2025-01-02 11:48:00,B,Line-4,OP-11,,95.57,None,1
+Batch-39,Machining,2025-01-03 06:55:00,A,Line-2,OP-20,,,None,0
+Batch-39,Sintering,2025-01-03 07:26:00,A,Line-1,OP-09,1176.77,,Cracks,0
+Batch-39,Coating,2025-01-03 07:37:00,A,Line-1,OP-08,,,Dimensional Error,0
+Batch-39,Packaging,2025-01-03 08:01:00,B,Line-3,OP-12,,,None,1
+Batch-39,Powder Preparation,2025-01-03 08:17:00,C,Line-4,OP-03,,,None,0
+Batch-39,Raw Material Inspection,2025-01-03 08:36:00,A,Line-1,OP-16,,,None,0
+Batch-39,Magnetization,2025-01-03 08:57:00,A,Line-4,OP-04,,,None,0
+Batch-39,Pressing,2025-01-03 09:18:00,B,Line-1,OP-04,,115.43,None,0
+Batch-39,Final Inspection,2025-01-03 09:42:00,B,Line-2,OP-06,,,None,0
+Batch-40,Pressing,2025-01-01 15:53:00,A,Line-1,OP-04,,113.59,None,0
+Batch-40,Magnetization,2025-01-01 16:23:00,A,Line-2,OP-07,,,None,0
+Batch-40,Sintering,2025-01-01 16:52:00,B,Line-3,OP-02,1035.16,,Dimensional Error,0
+Batch-40,Coating,2025-01-01 17:34:00,A,Line-4,OP-16,,,None,0
+Batch-40,Raw Material Inspection,2025-01-01 18:16:00,C,Line-3,OP-05,,,Surface Defect,0
+Batch-40,Packaging,2025-01-01 18:41:00,C,Line-4,OP-15,,,Dimensional Error,1
+Batch-40,Final Inspection,2025-01-01 19:25:00,A,Line-2,OP-06,,,None,0
+Batch-40,Powder Preparation,2025-01-01 19:47:00,A,Line-3,OP-12,,,None,0
+Batch-41,Coating,2025-01-02 20:13:00,B,Line-4,OP-10,,,None,0
+Batch-41,Raw Material Inspection,2025-01-02 20:52:00,A,Line-4,OP-08,,,None,0
+Batch-41,Magnetization,2025-01-02 21:07:00,A,Line-4,OP-05,,,Dimensional Error,0
+Batch-41,Packaging,2025-01-02 21:21:00,A,Line-3,OP-09,,,None,1
+Batch-41,Final Inspection,2025-01-02 21:47:00,B,Line-2,OP-16,,,None,0
+Batch-41,Sintering,2025-01-02 22:14:00,C,Line-1,OP-02,916.06,,None,0
+Batch-41,Powder Preparation,2025-01-02 22:58:00,B,Line-4,OP-01,,,None,1
+Batch-41,Machining,2025-01-02 23:36:00,A,Line-3,OP-08,,,None,0
+Batch-42,Raw Material Inspection,2025-01-02 04:46:00,C,Line-2,OP-01,,,Cracks,0
+Batch-42,Powder Preparation,2025-01-02 05:13:00,C,Line-1,OP-01,,,Surface Defect,1
+Batch-42,Final Inspection,2025-01-02 05:57:00,B,Line-4,OP-04,,,Dimensional Error,0
+Batch-42,Coating,2025-01-02 06:41:00,A,Line-4,OP-08,,,None,0
+Batch-42,Magnetization,2025-01-02 07:14:00,A,Line-2,OP-19,,,None,0
+Batch-42,Sintering,2025-01-02 07:30:00,B,Line-3,OP-20,1134.09,,None,0
+Batch-43,Powder Preparation,2025-01-02 07:50:00,C,Line-3,OP-08,,,None,0
+Batch-43,Machining,2025-01-02 08:27:00,A,Line-2,OP-17,,,None,0
+Batch-43,Raw Material Inspection,2025-01-02 08:53:00,A,Line-1,OP-03,,,None,0
+Batch-43,Coating,2025-01-02 09:08:00,C,Line-3,OP-18,,,None,0
+Batch-43,Final Inspection,2025-01-02 09:46:00,C,Line-4,OP-18,,,None,0
+Batch-43,Sintering,2025-01-02 10:26:00,B,Line-2,OP-03,906.04,,Cracks,0
+Batch-44,Raw Material Inspection,2025-01-02 02:25:00,A,Line-2,OP-03,,,Low Magnetic Strength,1
+Batch-44,Pressing,2025-01-02 03:04:00,C,Line-2,OP-05,,95.13,None,0
+Batch-44,Magnetization,2025-01-02 03:41:00,A,Line-4,OP-17,,,Dimensional Error,0
+Batch-44,Packaging,2025-01-02 04:11:00,A,Line-1,OP-07,,,Cracks,0
+Batch-44,Final Inspection,2025-01-02 04:25:00,B,Line-1,OP-20,,,Cracks,0
+Batch-44,Machining,2025-01-02 04:57:00,A,Line-1,OP-16,,,None,0
+Batch-45,Coating,2025-01-04 16:22:00,C,Line-3,OP-08,,,None,0
+Batch-45,Powder Preparation,2025-01-04 16:49:00,B,Line-4,OP-15,,,None,0
+Batch-45,Raw Material Inspection,2025-01-04 17:28:00,C,Line-2,OP-16,,,Cracks,0
+Batch-45,Pressing,2025-01-04 17:39:00,B,Line-1,OP-15,,94.51,None,0
+Batch-45,Final Inspection,2025-01-04 18:06:00,B,Line-4,OP-16,,,None,0
+Batch-45,Machining,2025-01-04 18:32:00,B,Line-3,OP-02,,,Dimensional Error,0
+Batch-45,Sintering,2025-01-04 19:06:00,A,Line-3,OP-02,968.73,,Cracks,0
+Batch-45,Packaging,2025-01-04 19:33:00,A,Line-1,OP-16,,,None,0
+Batch-45,Magnetization,2025-01-04 20:12:00,B,Line-1,OP-13,,,None,0
+Batch-46,Pressing,2025-01-04 17:34:00,B,Line-4,OP-08,,103.16,None,1
+Batch-46,Packaging,2025-01-04 17:41:00,A,Line-4,OP-06,,,None,0
+Batch-46,Powder Preparation,2025-01-04 17:59:00,B,Line-2,OP-09,,,Surface Defect,0
+Batch-46,Final Inspection,2025-01-04 18:17:00,C,Line-4,OP-15,,,Low Magnetic Strength,0
+Batch-46,Machining,2025-01-04 18:46:00,B,Line-4,OP-16,,,None,0
+Batch-46,Coating,2025-01-04 19:19:00,A,Line-2,OP-11,,,None,0
+Batch-47,Powder Preparation,2025-01-03 12:43:00,B,Line-4,OP-13,,,None,0
+Batch-47,Pressing,2025-01-03 13:07:00,C,Line-1,OP-11,,119.01,None,0
+Batch-47,Packaging,2025-01-03 13:21:00,A,Line-1,OP-17,,,None,0
+Batch-47,Machining,2025-01-03 13:45:00,A,Line-3,OP-09,,,None,0
+Batch-47,Final Inspection,2025-01-03 13:55:00,A,Line-2,OP-02,,,None,0
+Batch-47,Sintering,2025-01-03 14:19:00,C,Line-3,OP-05,964.29,,None,0
+Batch-47,Magnetization,2025-01-03 14:58:00,B,Line-2,OP-11,,,Dimensional Error,0
+Batch-48,Machining,2025-01-03 07:56:00,A,Line-1,OP-07,,,Cracks,0
+Batch-48,Powder Preparation,2025-01-03 08:22:00,C,Line-2,OP-17,,,None,0
+Batch-48,Magnetization,2025-01-03 08:41:00,A,Line-1,OP-06,,,None,0
+Batch-48,Packaging,2025-01-03 08:48:00,A,Line-3,OP-20,,,Low Magnetic Strength,0
+Batch-48,Raw Material Inspection,2025-01-03 09:16:00,B,Line-3,OP-09,,,None,1
+Batch-48,Pressing,2025-01-03 09:44:00,A,Line-2,OP-18,,108.97,None,0
+Batch-49,Powder Preparation,2025-01-01 14:17:00,A,Line-4,OP-20,,,None,0
+Batch-49,Machining,2025-01-01 14:32:00,B,Line-4,OP-06,,,Cracks,0
+Batch-49,Magnetization,2025-01-01 14:42:00,A,Line-2,OP-05,,,Low Magnetic Strength,0
+Batch-49,Final Inspection,2025-01-01 15:05:00,C,Line-4,OP-20,,,Dimensional Error,1
+Batch-49,Raw Material Inspection,2025-01-01 15:11:00,B,Line-1,OP-06,,,Low Magnetic Strength,0
+Batch-49,Packaging,2025-01-01 15:35:00,B,Line-2,OP-09,,,Surface Defect,1
+Batch-50,Raw Material Inspection,2025-01-03 19:04:00,B,Line-2,OP-18,,,None,0
+Batch-50,Pressing,2025-01-03 19:21:00,C,Line-1,OP-17,,95.34,Cracks,0
+Batch-50,Powder Preparation,2025-01-03 19:53:00,A,Line-3,OP-11,,,Cracks,0
+Batch-50,Magnetization,2025-01-03 20:29:00,C,Line-4,OP-03,,,Low Magnetic Strength,1
+Batch-50,Coating,2025-01-03 21:05:00,A,Line-4,OP-02,,,None,0
+Batch-50,Sintering,2025-01-03 21:25:00,B,Line-1,OP-04,1019.51,,None,0
+Batch-50,Packaging,2025-01-03 22:10:00,B,Line-2,OP-06,,,None,0
+Batch-50,Final Inspection,2025-01-03 22:28:00,C,Line-3,OP-05,,,None,0
+Batch-51,Powder Preparation,2025-01-04 08:26:00,C,Line-2,OP-15,,,None,0
+Batch-51,Magnetization,2025-01-04 08:50:00,C,Line-2,OP-02,,,None,0
+Batch-51,Final Inspection,2025-01-04 08:57:00,B,Line-1,OP-04,,,None,0
+Batch-51,Sintering,2025-01-04 09:28:00,B,Line-1,OP-05,966.15,,Low Magnetic Strength,0
+Batch-51,Machining,2025-01-04 09:55:00,C,Line-3,OP-15,,,None,0
+Batch-51,Packaging,2025-01-04 10:07:00,A,Line-1,OP-05,,,Dimensional Error,0
+Batch-51,Pressing,2025-01-04 10:21:00,A,Line-4,OP-18,,109.85,None,0
+Batch-51,Coating,2025-01-04 10:57:00,C,Line-1,OP-08,,,Dimensional Error,0
+Batch-51,Raw Material Inspection,2025-01-04 11:26:00,C,Line-2,OP-17,,,None,0
+Batch-52,Machining,2025-01-03 08:02:00,C,Line-3,OP-20,,,None,0
+Batch-52,Final Inspection,2025-01-03 08:12:00,B,Line-4,OP-19,,,Low Magnetic Strength,0
+Batch-52,Sintering,2025-01-03 08:27:00,B,Line-3,OP-16,1162.36,,None,1
+Batch-52,Raw Material Inspection,2025-01-03 08:39:00,A,Line-3,OP-13,,,None,0
+Batch-52,Packaging,2025-01-03 08:46:00,B,Line-3,OP-04,,,None,0
+Batch-52,Powder Preparation,2025-01-03 09:29:00,C,Line-4,OP-04,,,None,0
+Batch-52,Coating,2025-01-03 09:36:00,B,Line-1,OP-06,,,None,0
+Batch-52,Pressing,2025-01-03 10:00:00,C,Line-2,OP-02,,119.69,Surface Defect,1
+Batch-53,Packaging,2025-01-03 07:50:00,A,Line-2,OP-12,,,Cracks,0
+Batch-53,Powder Preparation,2025-01-03 08:27:00,C,Line-3,OP-05,,,None,0
+Batch-53,Raw Material Inspection,2025-01-03 08:47:00,B,Line-4,OP-14,,,None,0
+Batch-53,Coating,2025-01-03 09:28:00,C,Line-3,OP-07,,,Cracks,0
+Batch-53,Machining,2025-01-03 10:08:00,A,Line-1,OP-05,,,None,0
+Batch-53,Sintering,2025-01-03 10:53:00,B,Line-4,OP-09,1164.03,,None,0
+Batch-54,Powder Preparation,2025-01-01 11:06:00,A,Line-3,OP-10,,,None,0
+Batch-54,Pressing,2025-01-01 11:12:00,A,Line-4,OP-16,,89.74,None,1
+Batch-54,Machining,2025-01-01 11:44:00,C,Line-1,OP-01,,,Low Magnetic Strength,1
+Batch-54,Sintering,2025-01-01 12:27:00,B,Line-1,OP-13,1150.56,,Cracks,0
+Batch-54,Packaging,2025-01-01 12:49:00,B,Line-3,OP-05,,,None,0
+Batch-54,Coating,2025-01-01 12:58:00,A,Line-1,OP-11,,,None,0
+Batch-54,Raw Material Inspection,2025-01-01 13:14:00,C,Line-4,OP-16,,,None,0
+Batch-54,Magnetization,2025-01-01 13:22:00,C,Line-2,OP-05,,,None,1
+Batch-55,Final Inspection,2025-01-02 21:49:00,C,Line-1,OP-16,,,Dimensional Error,1
+Batch-55,Packaging,2025-01-02 22:29:00,A,Line-2,OP-10,,,None,0
+Batch-55,Sintering,2025-01-02 23:01:00,A,Line-2,OP-16,1007.6,,None,0
+Batch-55,Magnetization,2025-01-02 23:38:00,A,Line-1,OP-13,,,Cracks,0
+Batch-55,Pressing,2025-01-03 00:08:00,C,Line-3,OP-10,,110.65,None,0
+Batch-55,Machining,2025-01-03 00:48:00,C,Line-2,OP-17,,,Dimensional Error,0
+Batch-55,Coating,2025-01-03 01:06:00,C,Line-1,OP-10,,,Dimensional Error,1
+Batch-55,Raw Material Inspection,2025-01-03 01:19:00,B,Line-1,OP-01,,,None,0
+Batch-55,Powder Preparation,2025-01-03 01:50:00,B,Line-1,OP-11,,,None,0
+Batch-56,Final Inspection,2025-01-02 03:19:00,C,Line-4,OP-03,,,Surface Defect,0
+Batch-56,Coating,2025-01-02 04:00:00,A,Line-3,OP-07,,,Cracks,0
+Batch-56,Packaging,2025-01-02 04:07:00,C,Line-3,OP-11,,,None,0
+Batch-56,Magnetization,2025-01-02 04:36:00,C,Line-3,OP-10,,,Cracks,1
+Batch-56,Machining,2025-01-02 05:12:00,A,Line-1,OP-08,,,Low Magnetic Strength,0
+Batch-56,Pressing,2025-01-02 05:55:00,A,Line-1,OP-20,,87.7,Low Magnetic Strength,0
+Batch-57,Final Inspection,2025-01-02 02:31:00,B,Line-2,OP-09,,,None,0
+Batch-57,Packaging,2025-01-02 02:37:00,B,Line-3,OP-05,,,None,0
+Batch-57,Machining,2025-01-02 02:42:00,C,Line-1,OP-07,,,None,1
+Batch-57,Magnetization,2025-01-02 03:21:00,B,Line-1,OP-15,,,Low Magnetic Strength,0
+Batch-57,Sintering,2025-01-02 03:42:00,B,Line-4,OP-04,935.71,,None,0
+Batch-57,Coating,2025-01-02 03:51:00,C,Line-2,OP-03,,,Cracks,0
+Batch-57,Raw Material Inspection,2025-01-02 04:16:00,B,Line-1,OP-20,,,Cracks,0
+Batch-58,Coating,2025-01-02 20:31:00,A,Line-1,OP-05,,,None,0
+Batch-58,Packaging,2025-01-02 21:03:00,C,Line-2,OP-08,,,None,0
+Batch-58,Magnetization,2025-01-02 21:08:00,C,Line-3,OP-18,,,Low Magnetic Strength,0
+Batch-58,Machining,2025-01-02 21:52:00,B,Line-2,OP-19,,,None,0
+Batch-58,Final Inspection,2025-01-02 21:58:00,B,Line-1,OP-03,,,Low Magnetic Strength,0
+Batch-58,Pressing,2025-01-02 22:08:00,A,Line-4,OP-03,,119.35,None,0
+Batch-59,Packaging,2025-01-02 14:58:00,A,Line-2,OP-10,,,Cracks,0
+Batch-59,Coating,2025-01-02 15:10:00,C,Line-3,OP-03,,,None,0
+Batch-59,Pressing,2025-01-02 15:22:00,A,Line-3,OP-06,,90.18,Low Magnetic Strength,1
+Batch-59,Machining,2025-01-02 16:07:00,A,Line-3,OP-18,,,None,0
+Batch-59,Sintering,2025-01-02 16:32:00,A,Line-2,OP-11,948.01,,None,0
+Batch-59,Final Inspection,2025-01-02 16:49:00,C,Line-3,OP-16,,,None,0
+Batch-60,Magnetization,2025-01-02 04:37:00,A,Line-1,OP-06,,,Surface Defect,0
+Batch-60,Final Inspection,2025-01-02 04:57:00,C,Line-1,OP-15,,,Dimensional Error,0
+Batch-60,Coating,2025-01-02 05:13:00,A,Line-3,OP-04,,,None,0
+Batch-60,Raw Material Inspection,2025-01-02 05:57:00,A,Line-2,OP-06,,,Dimensional Error,1
+Batch-60,Machining,2025-01-02 06:34:00,B,Line-2,OP-15,,,None,0
+Batch-60,Sintering,2025-01-02 07:16:00,B,Line-2,OP-12,1064.87,,None,0
+Batch-60,Powder Preparation,2025-01-02 07:35:00,A,Line-1,OP-10,,,None,0
+Batch-61,Machining,2025-01-02 18:07:00,A,Line-4,OP-02,,,Dimensional Error,0
+Batch-61,Coating,2025-01-02 18:16:00,C,Line-1,OP-05,,,Low Magnetic Strength,0
+Batch-61,Powder Preparation,2025-01-02 18:32:00,C,Line-1,OP-04,,,Cracks,1
+Batch-61,Final Inspection,2025-01-02 19:04:00,A,Line-1,OP-02,,,None,1
+Batch-61,Magnetization,2025-01-02 19:28:00,B,Line-1,OP-17,,,None,0
+Batch-61,Packaging,2025-01-02 20:11:00,A,Line-4,OP-19,,,None,0
+Batch-62,Coating,2025-01-02 14:38:00,B,Line-4,OP-08,,,Cracks,0
+Batch-62,Final Inspection,2025-01-02 14:46:00,B,Line-3,OP-17,,,None,0
+Batch-62,Powder Preparation,2025-01-02 14:55:00,B,Line-1,OP-07,,,None,0
+Batch-62,Magnetization,2025-01-02 15:26:00,B,Line-4,OP-05,,,None,0
+Batch-62,Machining,2025-01-02 15:31:00,B,Line-2,OP-04,,,None,0
+Batch-62,Packaging,2025-01-02 15:50:00,C,Line-4,OP-09,,,Low Magnetic Strength,0
+Batch-62,Pressing,2025-01-02 16:05:00,C,Line-1,OP-13,,89.01,Low Magnetic Strength,0
+Batch-62,Raw Material Inspection,2025-01-02 16:47:00,A,Line-1,OP-15,,,None,1
+Batch-62,Sintering,2025-01-02 16:57:00,A,Line-4,OP-03,1064.23,,None,0
+Batch-63,Machining,2025-01-04 11:37:00,A,Line-4,OP-05,,,None,0
+Batch-63,Powder Preparation,2025-01-04 11:44:00,B,Line-3,OP-09,,,None,0
+Batch-63,Magnetization,2025-01-04 12:06:00,C,Line-1,OP-19,,,None,1
+Batch-63,Final Inspection,2025-01-04 12:17:00,B,Line-2,OP-10,,,Surface Defect,0
+Batch-63,Sintering,2025-01-04 12:42:00,C,Line-3,OP-16,910.19,,Dimensional Error,0
+Batch-63,Raw Material Inspection,2025-01-04 13:05:00,C,Line-3,OP-14,,,None,0
+Batch-63,Pressing,2025-01-04 13:35:00,A,Line-1,OP-18,,114.98,None,0
+Batch-63,Coating,2025-01-04 13:41:00,C,Line-2,OP-09,,,None,0
+Batch-64,Packaging,2025-01-04 09:15:00,A,Line-1,OP-02,,,None,0
+Batch-64,Machining,2025-01-04 09:44:00,A,Line-2,OP-14,,,None,0
+Batch-64,Magnetization,2025-01-04 10:00:00,B,Line-3,OP-02,,,None,0
+Batch-64,Pressing,2025-01-04 10:14:00,B,Line-3,OP-15,,90.99,None,0
+Batch-64,Final Inspection,2025-01-04 10:38:00,A,Line-3,OP-20,,,None,0
+Batch-64,Coating,2025-01-04 10:51:00,B,Line-1,OP-19,,,None,0
+Batch-64,Powder Preparation,2025-01-04 11:30:00,A,Line-2,OP-07,,,None,0
+Batch-64,Sintering,2025-01-04 12:02:00,C,Line-3,OP-20,1164.4,,None,0
+Batch-64,Raw Material Inspection,2025-01-04 12:28:00,C,Line-3,OP-15,,,Dimensional Error,1
+Batch-65,Packaging,2025-01-03 21:55:00,A,Line-2,OP-18,,,None,1
+Batch-65,Final Inspection,2025-01-03 22:04:00,B,Line-4,OP-09,,,None,0
+Batch-65,Magnetization,2025-01-03 22:29:00,A,Line-3,OP-17,,,Low Magnetic Strength,1
+Batch-65,Raw Material Inspection,2025-01-03 23:12:00,A,Line-2,OP-17,,,None,0
+Batch-65,Powder Preparation,2025-01-03 23:48:00,A,Line-1,OP-16,,,None,0
+Batch-65,Coating,2025-01-04 00:13:00,B,Line-1,OP-05,,,Surface Defect,0
+Batch-65,Pressing,2025-01-04 00:29:00,A,Line-2,OP-18,,88.29,Cracks,0
+Batch-65,Machining,2025-01-04 01:03:00,A,Line-1,OP-08,,,None,0
+Batch-65,Sintering,2025-01-04 01:09:00,A,Line-4,OP-09,1143.66,,Low Magnetic Strength,0
+Batch-66,Pressing,2025-01-02 05:48:00,C,Line-1,OP-12,,116.56,None,0
+Batch-66,Coating,2025-01-02 06:33:00,A,Line-4,OP-12,,,None,0
+Batch-66,Powder Preparation,2025-01-02 07:01:00,A,Line-1,OP-18,,,None,0
+Batch-66,Machining,2025-01-02 07:19:00,C,Line-2,OP-01,,,None,0
+Batch-66,Sintering,2025-01-02 07:30:00,B,Line-2,OP-19,1146.93,,Cracks,0
+Batch-66,Final Inspection,2025-01-02 07:44:00,B,Line-1,OP-08,,,Low Magnetic Strength,0
+Batch-66,Raw Material Inspection,2025-01-02 08:28:00,C,Line-4,OP-15,,,None,0
+Batch-66,Packaging,2025-01-02 08:39:00,A,Line-4,OP-09,,,Dimensional Error,0
+Batch-66,Magnetization,2025-01-02 08:47:00,A,Line-3,OP-11,,,None,1
+Batch-67,Packaging,2025-01-02 22:32:00,A,Line-4,OP-20,,,Cracks,0
+Batch-67,Machining,2025-01-02 23:02:00,B,Line-3,OP-15,,,None,1
+Batch-67,Raw Material Inspection,2025-01-02 23:44:00,B,Line-4,OP-07,,,None,0
+Batch-67,Powder Preparation,2025-01-02 23:58:00,A,Line-2,OP-19,,,None,0
+Batch-67,Final Inspection,2025-01-03 00:42:00,C,Line-3,OP-01,,,None,0
+Batch-67,Coating,2025-01-03 01:26:00,C,Line-1,OP-01,,,Surface Defect,0
+Batch-68,Raw Material Inspection,2025-01-02 16:56:00,C,Line-4,OP-05,,,None,0
+Batch-68,Machining,2025-01-02 17:09:00,A,Line-2,OP-13,,,None,0
+Batch-68,Final Inspection,2025-01-02 17:41:00,B,Line-4,OP-06,,,Dimensional Error,0
+Batch-68,Sintering,2025-01-02 17:48:00,C,Line-3,OP-05,1019.8,,None,0
+Batch-68,Powder Preparation,2025-01-02 17:56:00,A,Line-1,OP-07,,,None,0
+Batch-68,Magnetization,2025-01-02 18:26:00,C,Line-4,OP-12,,,None,0
+Batch-69,Magnetization,2025-01-01 23:08:00,C,Line-1,OP-01,,,None,0
+Batch-69,Machining,2025-01-01 23:24:00,B,Line-4,OP-15,,,None,1
+Batch-69,Packaging,2025-01-02 00:09:00,B,Line-3,OP-04,,,None,0
+Batch-69,Powder Preparation,2025-01-02 00:29:00,A,Line-4,OP-11,,,None,0
+Batch-69,Raw Material Inspection,2025-01-02 00:54:00,C,Line-4,OP-03,,,None,0
+Batch-69,Coating,2025-01-02 01:04:00,A,Line-2,OP-14,,,None,0
+Batch-69,Final Inspection,2025-01-02 01:48:00,C,Line-1,OP-02,,,None,0
+Batch-70,Final Inspection,2025-01-02 00:40:00,A,Line-4,OP-18,,,None,0
+Batch-70,Powder Preparation,2025-01-02 01:01:00,C,Line-2,OP-17,,,None,0
+Batch-70,Machining,2025-01-02 01:41:00,B,Line-4,OP-05,,,None,0
+Batch-70,Packaging,2025-01-02 02:16:00,C,Line-4,OP-19,,,None,0
+Batch-70,Magnetization,2025-01-02 02:53:00,B,Line-4,OP-08,,,None,0
+Batch-70,Pressing,2025-01-02 03:15:00,C,Line-3,OP-14,,95.88,None,0
+Batch-70,Raw Material Inspection,2025-01-02 03:42:00,A,Line-4,OP-19,,,Cracks,0
+Batch-70,Coating,2025-01-02 03:58:00,A,Line-2,OP-19,,,None,0
+Batch-71,Final Inspection,2025-01-04 14:31:00,C,Line-3,OP-09,,,Cracks,0
+Batch-71,Coating,2025-01-04 14:57:00,B,Line-2,OP-18,,,Cracks,0
+Batch-71,Machining,2025-01-04 15:09:00,C,Line-4,OP-14,,,None,0
+Batch-71,Pressing,2025-01-04 15:15:00,B,Line-3,OP-07,,97.06,None,0
+Batch-71,Powder Preparation,2025-01-04 15:30:00,A,Line-4,OP-10,,,None,0
+Batch-71,Packaging,2025-01-04 15:59:00,B,Line-4,OP-01,,,None,0
+Batch-71,Magnetization,2025-01-04 16:08:00,B,Line-2,OP-13,,,None,0
+Batch-72,Packaging,2025-01-04 18:31:00,C,Line-1,OP-20,,,None,0
+Batch-72,Magnetization,2025-01-04 18:56:00,B,Line-2,OP-16,,,None,0
+Batch-72,Raw Material Inspection,2025-01-04 19:19:00,A,Line-2,OP-02,,,Cracks,0
+Batch-72,Final Inspection,2025-01-04 19:45:00,C,Line-2,OP-01,,,None,0
+Batch-72,Machining,2025-01-04 20:23:00,C,Line-1,OP-07,,,Dimensional Error,0
+Batch-72,Sintering,2025-01-04 20:47:00,C,Line-2,OP-16,1144.98,,Dimensional Error,0
+Batch-72,Coating,2025-01-04 21:23:00,A,Line-4,OP-16,,,None,0
+Batch-72,Pressing,2025-01-04 22:05:00,A,Line-1,OP-15,,105.29,Cracks,1
+Batch-72,Powder Preparation,2025-01-04 22:40:00,B,Line-2,OP-17,,,None,0
+Batch-73,Powder Preparation,2025-01-03 08:13:00,A,Line-4,OP-20,,,None,0
+Batch-73,Coating,2025-01-03 08:24:00,A,Line-3,OP-18,,,Cracks,1
+Batch-73,Final Inspection,2025-01-03 08:36:00,A,Line-2,OP-03,,,None,1
+Batch-73,Sintering,2025-01-03 08:52:00,C,Line-2,OP-02,1103.26,,None,0
+Batch-73,Machining,2025-01-03 09:36:00,C,Line-3,OP-12,,,None,0
+Batch-73,Magnetization,2025-01-03 10:15:00,B,Line-1,OP-09,,,None,0
+Batch-73,Packaging,2025-01-03 10:21:00,A,Line-3,OP-14,,,Low Magnetic Strength,0
+Batch-73,Raw Material Inspection,2025-01-03 11:04:00,C,Line-1,OP-13,,,None,0
+Batch-74,Machining,2025-01-02 12:51:00,B,Line-1,OP-04,,,None,0
+Batch-74,Packaging,2025-01-02 13:28:00,A,Line-1,OP-12,,,Low Magnetic Strength,0
+Batch-74,Coating,2025-01-02 13:49:00,B,Line-2,OP-07,,,Cracks,0
+Batch-74,Powder Preparation,2025-01-02 13:56:00,B,Line-2,OP-16,,,None,0
+Batch-74,Raw Material Inspection,2025-01-02 14:36:00,A,Line-1,OP-12,,,Dimensional Error,1
+Batch-74,Sintering,2025-01-02 15:08:00,B,Line-4,OP-05,922.29,,None,0
+Batch-74,Final Inspection,2025-01-02 15:13:00,A,Line-4,OP-01,,,None,0
+Batch-74,Magnetization,2025-01-02 15:40:00,C,Line-1,OP-12,,,None,0
+Batch-74,Pressing,2025-01-02 16:21:00,A,Line-4,OP-08,,107.83,None,1
+Batch-75,Magnetization,2025-01-03 04:37:00,C,Line-2,OP-09,,,None,0
+Batch-75,Final Inspection,2025-01-03 05:22:00,B,Line-2,OP-01,,,None,0
+Batch-75,Coating,2025-01-03 05:56:00,A,Line-3,OP-02,,,None,0
+Batch-75,Machining,2025-01-03 06:24:00,C,Line-1,OP-04,,,Surface Defect,0
+Batch-75,Packaging,2025-01-03 07:05:00,A,Line-4,OP-13,,,None,0
+Batch-75,Sintering,2025-01-03 07:33:00,B,Line-3,OP-19,1109.25,,Surface Defect,0
+Batch-75,Powder Preparation,2025-01-03 07:52:00,B,Line-4,OP-12,,,None,0
+Batch-75,Raw Material Inspection,2025-01-03 07:59:00,A,Line-3,OP-12,,,None,0
+Batch-75,Pressing,2025-01-03 08:40:00,B,Line-2,OP-15,,81.36,Low Magnetic Strength,0
+Batch-76,Magnetization,2025-01-02 20:30:00,C,Line-4,OP-20,,,Low Magnetic Strength,1
+Batch-76,Coating,2025-01-02 20:49:00,A,Line-1,OP-05,,,None,0
+Batch-76,Final Inspection,2025-01-02 21:08:00,B,Line-1,OP-02,,,None,0
+Batch-76,Powder Preparation,2025-01-02 21:27:00,C,Line-4,OP-17,,,None,0
+Batch-76,Pressing,2025-01-02 21:48:00,C,Line-2,OP-07,,84.04,None,0
+Batch-76,Packaging,2025-01-02 22:03:00,A,Line-4,OP-13,,,Low Magnetic Strength,0
+Batch-76,Raw Material Inspection,2025-01-02 22:44:00,C,Line-2,OP-09,,,None,0
+Batch-77,Coating,2025-01-03 07:39:00,C,Line-3,OP-10,,,Dimensional Error,0
+Batch-77,Powder Preparation,2025-01-03 08:09:00,A,Line-1,OP-13,,,None,0
+Batch-77,Magnetization,2025-01-03 08:17:00,B,Line-2,OP-02,,,None,0
+Batch-77,Packaging,2025-01-03 08:47:00,A,Line-2,OP-05,,,None,0
+Batch-77,Sintering,2025-01-03 08:54:00,C,Line-1,OP-05,987.3,,None,0
+Batch-77,Machining,2025-01-03 09:35:00,A,Line-3,OP-02,,,None,0
+Batch-77,Raw Material Inspection,2025-01-03 09:44:00,C,Line-4,OP-07,,,None,0
+Batch-77,Final Inspection,2025-01-03 10:08:00,B,Line-4,OP-06,,,None,1
+Batch-77,Pressing,2025-01-03 10:35:00,B,Line-2,OP-12,,81.41,None,0
+Batch-78,Pressing,2025-01-02 13:43:00,B,Line-2,OP-18,,80.06,Surface Defect,0
+Batch-78,Packaging,2025-01-02 13:57:00,A,Line-2,OP-13,,,Cracks,0
+Batch-78,Coating,2025-01-02 14:16:00,C,Line-1,OP-17,,,None,0
+Batch-78,Powder Preparation,2025-01-02 14:43:00,B,Line-2,OP-09,,,None,0
+Batch-78,Machining,2025-01-02 15:17:00,C,Line-4,OP-14,,,None,0
+Batch-78,Raw Material Inspection,2025-01-02 15:28:00,C,Line-1,OP-18,,,None,0
+Batch-78,Final Inspection,2025-01-02 15:54:00,C,Line-2,OP-13,,,None,0
+Batch-78,Sintering,2025-01-02 16:02:00,C,Line-4,OP-18,1126.94,,Low Magnetic Strength,0
+Batch-79,Magnetization,2025-01-04 04:25:00,A,Line-2,OP-16,,,None,0
+Batch-79,Final Inspection,2025-01-04 04:39:00,B,Line-3,OP-10,,,Surface Defect,1
+Batch-79,Pressing,2025-01-04 05:13:00,A,Line-4,OP-15,,118.62,None,0
+Batch-79,Machining,2025-01-04 05:25:00,A,Line-1,OP-20,,,None,0
+Batch-79,Powder Preparation,2025-01-04 06:10:00,A,Line-3,OP-01,,,None,0
+Batch-79,Raw Material Inspection,2025-01-04 06:17:00,C,Line-2,OP-16,,,None,0
+Batch-79,Packaging,2025-01-04 07:00:00,B,Line-3,OP-11,,,Surface Defect,0
+Batch-79,Coating,2025-01-04 07:24:00,C,Line-3,OP-16,,,None,0
+Batch-79,Sintering,2025-01-04 07:51:00,C,Line-3,OP-06,967.31,,Dimensional Error,0
+Batch-80,Packaging,2025-01-03 12:08:00,C,Line-2,OP-20,,,None,0
+Batch-80,Machining,2025-01-03 12:44:00,A,Line-4,OP-13,,,Dimensional Error,1
+Batch-80,Final Inspection,2025-01-03 13:17:00,B,Line-1,OP-15,,,None,0
+Batch-80,Powder Preparation,2025-01-03 13:43:00,C,Line-4,OP-06,,,None,0
+Batch-80,Pressing,2025-01-03 14:01:00,A,Line-2,OP-11,,111.64,Cracks,0
+Batch-80,Magnetization,2025-01-03 14:24:00,C,Line-2,OP-13,,,None,0
+Batch-80,Raw Material Inspection,2025-01-03 15:07:00,B,Line-4,OP-01,,,None,0
+Batch-81,Powder Preparation,2025-01-03 03:52:00,B,Line-2,OP-11,,,Dimensional Error,0
+Batch-81,Magnetization,2025-01-03 04:09:00,B,Line-3,OP-08,,,Low Magnetic Strength,0
+Batch-81,Raw Material Inspection,2025-01-03 04:39:00,B,Line-3,OP-10,,,None,0
+Batch-81,Sintering,2025-01-03 05:20:00,A,Line-3,OP-16,951.27,,None,0
+Batch-81,Final Inspection,2025-01-03 05:39:00,B,Line-1,OP-12,,,None,0
+Batch-81,Coating,2025-01-03 06:09:00,A,Line-3,OP-02,,,Low Magnetic Strength,0
+Batch-81,Packaging,2025-01-03 06:27:00,A,Line-4,OP-15,,,None,0
+Batch-81,Pressing,2025-01-03 06:48:00,B,Line-1,OP-20,,107.81,None,0
+Batch-81,Machining,2025-01-03 06:55:00,A,Line-2,OP-04,,,None,0
+Batch-82,Sintering,2025-01-01 11:17:00,A,Line-3,OP-06,1019.89,,None,1
+Batch-82,Coating,2025-01-01 11:35:00,C,Line-2,OP-12,,,Cracks,0
+Batch-82,Powder Preparation,2025-01-01 12:02:00,C,Line-2,OP-16,,,None,0
+Batch-82,Raw Material Inspection,2025-01-01 12:39:00,A,Line-1,OP-06,,,None,1
+Batch-82,Magnetization,2025-01-01 12:53:00,B,Line-1,OP-02,,,None,0
+Batch-82,Pressing,2025-01-01 12:59:00,B,Line-2,OP-11,,87.58,None,0
+Batch-83,Magnetization,2025-01-03 20:34:00,A,Line-3,OP-15,,,None,0
+Batch-83,Pressing,2025-01-03 20:56:00,C,Line-4,OP-18,,105.89,Dimensional Error,0
+Batch-83,Sintering,2025-01-03 21:07:00,C,Line-2,OP-06,1032.05,,None,0
+Batch-83,Raw Material Inspection,2025-01-03 21:28:00,A,Line-4,OP-02,,,None,0
+Batch-83,Powder Preparation,2025-01-03 22:12:00,C,Line-2,OP-16,,,Dimensional Error,0
+Batch-83,Final Inspection,2025-01-03 22:19:00,B,Line-1,OP-16,,,Cracks,0
+Batch-83,Coating,2025-01-03 22:29:00,A,Line-1,OP-01,,,None,0
+Batch-83,Machining,2025-01-03 22:40:00,C,Line-3,OP-04,,,Surface Defect,1
+Batch-84,Magnetization,2025-01-03 08:17:00,A,Line-3,OP-16,,,None,0
+Batch-84,Final Inspection,2025-01-03 08:24:00,A,Line-4,OP-19,,,None,0
+Batch-84,Coating,2025-01-03 09:00:00,B,Line-4,OP-19,,,Low Magnetic Strength,0
+Batch-84,Machining,2025-01-03 09:27:00,A,Line-2,OP-16,,,None,0
+Batch-84,Packaging,2025-01-03 09:44:00,B,Line-3,OP-16,,,Dimensional Error,0
+Batch-84,Powder Preparation,2025-01-03 10:07:00,B,Line-2,OP-01,,,None,0
+Batch-84,Raw Material Inspection,2025-01-03 10:49:00,C,Line-1,OP-16,,,Cracks,0
+Batch-84,Pressing,2025-01-03 11:22:00,C,Line-1,OP-15,,98.18,None,0
+Batch-85,Coating,2025-01-02 13:33:00,C,Line-2,OP-16,,,None,0
+Batch-85,Powder Preparation,2025-01-02 14:17:00,A,Line-3,OP-18,,,None,0
+Batch-85,Final Inspection,2025-01-02 14:37:00,A,Line-2,OP-14,,,Surface Defect,0
+Batch-85,Raw Material Inspection,2025-01-02 15:14:00,A,Line-1,OP-15,,,None,0
+Batch-85,Machining,2025-01-02 15:32:00,B,Line-1,OP-14,,,None,0
+Batch-85,Pressing,2025-01-02 16:16:00,C,Line-1,OP-04,,95.32,Cracks,0
+Batch-86,Coating,2025-01-03 14:29:00,C,Line-2,OP-03,,,None,0
+Batch-86,Packaging,2025-01-03 15:14:00,C,Line-4,OP-07,,,Cracks,0
+Batch-86,Powder Preparation,2025-01-03 15:43:00,A,Line-1,OP-01,,,None,1
+Batch-86,Raw Material Inspection,2025-01-03 16:28:00,B,Line-2,OP-04,,,None,0
+Batch-86,Pressing,2025-01-03 17:10:00,B,Line-1,OP-03,,80.32,None,1
+Batch-86,Machining,2025-01-03 17:26:00,C,Line-4,OP-05,,,None,0
+Batch-86,Final Inspection,2025-01-03 17:58:00,B,Line-2,OP-20,,,None,0
+Batch-87,Machining,2025-01-03 02:41:00,B,Line-2,OP-11,,,Cracks,0
+Batch-87,Pressing,2025-01-03 02:54:00,C,Line-2,OP-18,,101.87,None,0
+Batch-87,Final Inspection,2025-01-03 03:26:00,B,Line-1,OP-02,,,None,1
+Batch-87,Raw Material Inspection,2025-01-03 03:40:00,A,Line-1,OP-08,,,None,0
+Batch-87,Magnetization,2025-01-03 03:51:00,B,Line-1,OP-18,,,Cracks,0
+Batch-87,Powder Preparation,2025-01-03 04:14:00,B,Line-1,OP-02,,,None,0
+Batch-87,Sintering,2025-01-03 04:56:00,B,Line-2,OP-14,1146.59,,None,0
+Batch-87,Packaging,2025-01-03 05:02:00,B,Line-4,OP-18,,,None,0
+Batch-88,Packaging,2025-01-02 03:14:00,B,Line-4,OP-02,,,None,0
+Batch-88,Pressing,2025-01-02 03:23:00,A,Line-3,OP-06,,86.64,None,0
+Batch-88,Raw Material Inspection,2025-01-02 03:55:00,A,Line-4,OP-15,,,None,0
+Batch-88,Final Inspection,2025-01-02 04:38:00,B,Line-4,OP-16,,,None,0
+Batch-88,Machining,2025-01-02 04:56:00,A,Line-4,OP-17,,,None,0
+Batch-88,Coating,2025-01-02 05:22:00,A,Line-4,OP-10,,,Surface Defect,0
+Batch-89,Coating,2025-01-04 09:04:00,C,Line-3,OP-19,,,None,0
+Batch-89,Sintering,2025-01-04 09:19:00,B,Line-4,OP-01,1197.24,,None,1
+Batch-89,Powder Preparation,2025-01-04 09:55:00,B,Line-4,OP-08,,,None,0
+Batch-89,Packaging,2025-01-04 10:27:00,C,Line-4,OP-16,,,None,0
+Batch-89,Machining,2025-01-04 10:58:00,B,Line-1,OP-17,,,None,0
+Batch-89,Final Inspection,2025-01-04 11:37:00,C,Line-4,OP-11,,,Low Magnetic Strength,0
+Batch-90,Pressing,2025-01-02 20:40:00,B,Line-4,OP-09,,102.38,None,0
+Batch-90,Packaging,2025-01-02 21:24:00,B,Line-2,OP-19,,,Cracks,0
+Batch-90,Machining,2025-01-02 22:02:00,C,Line-1,OP-17,,,Cracks,0
+Batch-90,Powder Preparation,2025-01-02 22:30:00,A,Line-3,OP-06,,,Cracks,0
+Batch-90,Sintering,2025-01-02 23:03:00,C,Line-1,OP-20,1142.46,,None,0
+Batch-90,Final Inspection,2025-01-02 23:13:00,A,Line-2,OP-13,,,None,0
+Batch-90,Coating,2025-01-02 23:30:00,C,Line-2,OP-05,,,None,0
+Batch-90,Magnetization,2025-01-02 23:38:00,B,Line-2,OP-12,,,None,0
+Batch-91,Powder Preparation,2025-01-02 16:06:00,B,Line-4,OP-11,,,None,0
+Batch-91,Packaging,2025-01-02 16:20:00,C,Line-1,OP-12,,,Low Magnetic Strength,0
+Batch-91,Raw Material Inspection,2025-01-02 16:37:00,C,Line-3,OP-20,,,Cracks,0
+Batch-91,Pressing,2025-01-02 17:06:00,B,Line-1,OP-11,,118.97,None,0
+Batch-91,Coating,2025-01-02 17:50:00,B,Line-1,OP-10,,,None,0
+Batch-91,Magnetization,2025-01-02 18:02:00,B,Line-3,OP-19,,,Low Magnetic Strength,0
+Batch-92,Coating,2025-01-01 21:40:00,C,Line-3,OP-15,,,None,0
+Batch-92,Raw Material Inspection,2025-01-01 22:11:00,B,Line-2,OP-01,,,None,0
+Batch-92,Magnetization,2025-01-01 22:53:00,C,Line-2,OP-07,,,None,0
+Batch-92,Packaging,2025-01-01 23:09:00,B,Line-2,OP-04,,,Cracks,1
+Batch-92,Sintering,2025-01-01 23:39:00,C,Line-3,OP-03,1136.91,,None,0
+Batch-92,Machining,2025-01-01 23:56:00,B,Line-4,OP-02,,,None,0
+Batch-93,Raw Material Inspection,2025-01-03 05:18:00,B,Line-4,OP-19,,,Cracks,0
+Batch-93,Coating,2025-01-03 05:46:00,C,Line-1,OP-13,,,Dimensional Error,0
+Batch-93,Magnetization,2025-01-03 06:16:00,C,Line-3,OP-06,,,Cracks,0
+Batch-93,Packaging,2025-01-03 06:52:00,B,Line-4,OP-19,,,Cracks,0
+Batch-93,Powder Preparation,2025-01-03 07:35:00,A,Line-4,OP-11,,,None,0
+Batch-93,Pressing,2025-01-03 07:41:00,C,Line-4,OP-10,,118.61,None,0
+Batch-94,Machining,2025-01-02 23:36:00,C,Line-4,OP-02,,,None,1
+Batch-94,Powder Preparation,2025-01-02 23:49:00,A,Line-1,OP-09,,,None,0
+Batch-94,Final Inspection,2025-01-03 00:28:00,B,Line-1,OP-04,,,None,0
+Batch-94,Raw Material Inspection,2025-01-03 00:38:00,C,Line-2,OP-04,,,None,0
+Batch-94,Coating,2025-01-03 01:06:00,C,Line-4,OP-17,,,Low Magnetic Strength,0
+Batch-94,Sintering,2025-01-03 01:38:00,B,Line-3,OP-14,1097.88,,Surface Defect,0
+Batch-95,Coating,2025-01-04 15:19:00,B,Line-4,OP-03,,,None,0
+Batch-95,Sintering,2025-01-04 15:37:00,C,Line-4,OP-03,1164.48,,None,0
+Batch-95,Raw Material Inspection,2025-01-04 16:19:00,A,Line-3,OP-03,,,None,0
+Batch-95,Pressing,2025-01-04 16:59:00,B,Line-3,OP-04,,92.56,None,0
+Batch-95,Magnetization,2025-01-04 17:38:00,A,Line-3,OP-04,,,Dimensional Error,0
+Batch-95,Machining,2025-01-04 18:17:00,A,Line-4,OP-08,,,None,1
+Batch-95,Powder Preparation,2025-01-04 18:28:00,C,Line-3,OP-13,,,Cracks,0
+Batch-95,Final Inspection,2025-01-04 19:03:00,C,Line-4,OP-08,,,None,0
+Batch-96,Powder Preparation,2025-01-02 10:18:00,A,Line-3,OP-07,,,None,0
+Batch-96,Coating,2025-01-02 10:58:00,A,Line-4,OP-06,,,None,0
+Batch-96,Raw Material Inspection,2025-01-02 11:14:00,C,Line-4,OP-04,,,None,0
+Batch-96,Magnetization,2025-01-02 11:31:00,C,Line-3,OP-15,,,Cracks,0
+Batch-96,Final Inspection,2025-01-02 11:45:00,A,Line-2,OP-17,,,None,0
+Batch-96,Machining,2025-01-02 12:02:00,B,Line-1,OP-19,,,None,0
+Batch-96,Sintering,2025-01-02 12:43:00,C,Line-4,OP-09,1109.38,,None,0
+Batch-97,Packaging,2025-01-04 06:23:00,B,Line-2,OP-18,,,None,0
+Batch-97,Powder Preparation,2025-01-04 06:33:00,B,Line-1,OP-04,,,None,0
+Batch-97,Pressing,2025-01-04 06:39:00,C,Line-1,OP-12,,80.48,None,0
+Batch-97,Final Inspection,2025-01-04 07:06:00,A,Line-3,OP-04,,,Cracks,0
+Batch-97,Sintering,2025-01-04 07:16:00,C,Line-4,OP-12,1165.9,,None,0
+Batch-97,Coating,2025-01-04 07:32:00,C,Line-1,OP-11,,,Surface Defect,0
+Batch-97,Magnetization,2025-01-04 07:57:00,C,Line-4,OP-07,,,Cracks,0
+Batch-98,Coating,2025-01-02 16:07:00,A,Line-3,OP-03,,,None,1
+Batch-98,Final Inspection,2025-01-02 16:15:00,A,Line-2,OP-01,,,None,0
+Batch-98,Powder Preparation,2025-01-02 16:36:00,A,Line-1,OP-13,,,None,1
+Batch-98,Sintering,2025-01-02 16:57:00,A,Line-3,OP-14,924.99,,None,0
+Batch-98,Pressing,2025-01-02 17:16:00,C,Line-3,OP-02,,87.66,None,0
+Batch-98,Packaging,2025-01-02 17:23:00,C,Line-1,OP-07,,,None,0
+Batch-98,Raw Material Inspection,2025-01-02 17:59:00,B,Line-3,OP-02,,,None,0
+Batch-98,Machining,2025-01-02 18:19:00,B,Line-2,OP-17,,,None,0
+Batch-98,Magnetization,2025-01-02 18:43:00,C,Line-1,OP-14,,,None,1
+Batch-99,Coating,2025-01-01 19:16:00,A,Line-2,OP-12,,,None,0
+Batch-99,Powder Preparation,2025-01-01 19:35:00,C,Line-1,OP-06,,,Cracks,0
+Batch-99,Packaging,2025-01-01 19:56:00,B,Line-1,OP-12,,,Surface Defect,1
+Batch-99,Magnetization,2025-01-01 20:28:00,B,Line-3,OP-02,,,None,1
+Batch-99,Machining,2025-01-01 20:53:00,B,Line-3,OP-09,,,None,0
+Batch-99,Raw Material Inspection,2025-01-01 21:21:00,C,Line-3,OP-07,,,None,0
+Batch-99,Sintering,2025-01-01 22:03:00,C,Line-3,OP-09,992.37,,Low Magnetic Strength,0
+Batch-99,Final Inspection,2025-01-01 22:12:00,B,Line-3,OP-11,,,None,0
+Batch-99,Pressing,2025-01-01 22:36:00,A,Line-3,OP-14,,93.15,Cracks,0
+Batch-100,Machining,2025-01-03 23:13:00,B,Line-3,OP-16,,,None,0
+Batch-100,Pressing,2025-01-03 23:58:00,C,Line-4,OP-03,,114.28,Dimensional Error,0
+Batch-100,Powder Preparation,2025-01-04 00:20:00,B,Line-3,OP-05,,,None,0
+Batch-100,Raw Material Inspection,2025-01-04 00:26:00,C,Line-3,OP-03,,,None,0
+Batch-100,Packaging,2025-01-04 00:57:00,B,Line-1,OP-18,,,None,0
+Batch-100,Sintering,2025-01-04 01:33:00,C,Line-1,OP-17,972.38,,None,0
+Batch-100,Magnetization,2025-01-04 01:38:00,C,Line-1,OP-15,,,Cracks,0
+Batch-100,Coating,2025-01-04 01:44:00,C,Line-3,OP-11,,,None,1
+Batch-100,Final Inspection,2025-01-04 01:51:00,C,Line-1,OP-01,,,None,0
+Batch-101,Sintering,2025-01-03 21:58:00,A,Line-3,OP-19,1010.72,,None,0
+Batch-101,Powder Preparation,2025-01-03 22:35:00,B,Line-3,OP-13,,,None,0
+Batch-101,Coating,2025-01-03 23:16:00,B,Line-3,OP-11,,,None,0
+Batch-101,Pressing,2025-01-03 23:22:00,C,Line-3,OP-03,,100.51,Low Magnetic Strength,1
+Batch-101,Machining,2025-01-04 00:07:00,C,Line-3,OP-06,,,None,0
+Batch-101,Raw Material Inspection,2025-01-04 00:19:00,A,Line-4,OP-12,,,None,0
+Batch-101,Packaging,2025-01-04 00:28:00,C,Line-4,OP-08,,,Dimensional Error,0
+Batch-101,Magnetization,2025-01-04 01:10:00,B,Line-4,OP-16,,,None,1
+Batch-101,Final Inspection,2025-01-04 01:46:00,C,Line-3,OP-13,,,None,0
+Batch-102,Sintering,2025-01-04 09:23:00,A,Line-4,OP-17,979.87,,Dimensional Error,0
+Batch-102,Machining,2025-01-04 09:53:00,B,Line-4,OP-02,,,Dimensional Error,0
+Batch-102,Powder Preparation,2025-01-04 10:28:00,A,Line-4,OP-18,,,None,0
+Batch-102,Magnetization,2025-01-04 10:44:00,B,Line-3,OP-17,,,None,0
+Batch-102,Raw Material Inspection,2025-01-04 10:50:00,C,Line-3,OP-07,,,None,0
+Batch-102,Coating,2025-01-04 11:11:00,B,Line-4,OP-18,,,None,0
+Batch-102,Pressing,2025-01-04 11:43:00,B,Line-3,OP-19,,81.09,None,0
+Batch-103,Pressing,2025-01-04 17:03:00,C,Line-4,OP-12,,80.79,None,0
+Batch-103,Powder Preparation,2025-01-04 17:39:00,A,Line-2,OP-12,,,None,0
+Batch-103,Packaging,2025-01-04 18:20:00,A,Line-3,OP-17,,,None,1
+Batch-103,Machining,2025-01-04 18:39:00,C,Line-1,OP-09,,,None,0
+Batch-103,Raw Material Inspection,2025-01-04 19:17:00,A,Line-2,OP-13,,,None,0
+Batch-103,Magnetization,2025-01-04 19:31:00,C,Line-1,OP-08,,,None,0
+Batch-104,Magnetization,2025-01-04 01:24:00,B,Line-4,OP-17,,,None,0
+Batch-104,Packaging,2025-01-04 02:05:00,B,Line-4,OP-02,,,None,1
+Batch-104,Powder Preparation,2025-01-04 02:30:00,B,Line-4,OP-20,,,Cracks,0
+Batch-104,Final Inspection,2025-01-04 02:57:00,C,Line-4,OP-07,,,None,0
+Batch-104,Pressing,2025-01-04 03:08:00,C,Line-1,OP-09,,111.26,None,0
+Batch-104,Sintering,2025-01-04 03:21:00,B,Line-4,OP-07,960.27,,None,0
+Batch-104,Coating,2025-01-04 03:36:00,C,Line-1,OP-14,,,Cracks,0
+Batch-104,Machining,2025-01-04 04:00:00,C,Line-4,OP-15,,,None,0
+Batch-105,Final Inspection,2025-01-04 08:00:00,C,Line-4,OP-17,,,None,0
+Batch-105,Pressing,2025-01-04 08:11:00,B,Line-1,OP-12,,94.86,None,0
+Batch-105,Packaging,2025-01-04 08:33:00,B,Line-2,OP-08,,,None,1
+Batch-105,Magnetization,2025-01-04 09:14:00,A,Line-1,OP-02,,,Surface Defect,0
+Batch-105,Raw Material Inspection,2025-01-04 09:47:00,B,Line-1,OP-20,,,Surface Defect,0
+Batch-105,Machining,2025-01-04 10:17:00,A,Line-2,OP-01,,,None,0
+Batch-105,Sintering,2025-01-04 10:44:00,C,Line-4,OP-20,1147.41,,None,1
+Batch-105,Coating,2025-01-04 10:54:00,C,Line-1,OP-01,,,None,0
+Batch-106,Sintering,2025-01-01 13:10:00,A,Line-1,OP-11,928.35,,Dimensional Error,1
+Batch-106,Powder Preparation,2025-01-01 13:31:00,A,Line-3,OP-07,,,None,0
+Batch-106,Magnetization,2025-01-01 14:11:00,C,Line-4,OP-11,,,Surface Defect,0
+Batch-106,Machining,2025-01-01 14:26:00,C,Line-2,OP-10,,,None,0
+Batch-106,Raw Material Inspection,2025-01-01 14:31:00,B,Line-2,OP-09,,,None,0
+Batch-106,Final Inspection,2025-01-01 14:51:00,B,Line-2,OP-13,,,None,0
+Batch-106,Packaging,2025-01-01 15:14:00,A,Line-4,OP-15,,,None,0
+Batch-106,Pressing,2025-01-01 15:56:00,C,Line-4,OP-10,,113.6,None,0
+Batch-107,Pressing,2025-01-03 23:35:00,C,Line-2,OP-16,,94.4,None,0
+Batch-107,Powder Preparation,2025-01-04 00:20:00,C,Line-4,OP-20,,,None,0
+Batch-107,Magnetization,2025-01-04 00:38:00,B,Line-1,OP-07,,,None,1
+Batch-107,Machining,2025-01-04 00:58:00,B,Line-4,OP-15,,,Low Magnetic Strength,0
+Batch-107,Sintering,2025-01-04 01:30:00,A,Line-4,OP-15,1171.6,,Low Magnetic Strength,0
+Batch-107,Packaging,2025-01-04 02:15:00,B,Line-4,OP-12,,,None,0
+Batch-107,Coating,2025-01-04 02:38:00,A,Line-3,OP-01,,,None,0
+Batch-107,Raw Material Inspection,2025-01-04 02:56:00,C,Line-3,OP-19,,,None,0
+Batch-107,Final Inspection,2025-01-04 03:04:00,B,Line-2,OP-03,,,None,0
+Batch-108,Powder Preparation,2025-01-04 07:12:00,C,Line-2,OP-13,,,None,0
+Batch-108,Coating,2025-01-04 07:26:00,C,Line-3,OP-09,,,None,0
+Batch-108,Final Inspection,2025-01-04 08:02:00,B,Line-4,OP-01,,,Low Magnetic Strength,0
+Batch-108,Sintering,2025-01-04 08:41:00,A,Line-1,OP-04,1036.23,,Cracks,0
+Batch-108,Machining,2025-01-04 08:46:00,C,Line-2,OP-03,,,Dimensional Error,0
+Batch-108,Packaging,2025-01-04 09:06:00,C,Line-4,OP-15,,,None,0
+Batch-108,Raw Material Inspection,2025-01-04 09:27:00,A,Line-2,OP-13,,,None,0
+Batch-109,Sintering,2025-01-02 03:04:00,A,Line-1,OP-17,1005.82,,Low Magnetic Strength,0
+Batch-109,Powder Preparation,2025-01-02 03:43:00,A,Line-1,OP-15,,,Low Magnetic Strength,0
+Batch-109,Coating,2025-01-02 03:56:00,A,Line-1,OP-07,,,None,0
+Batch-109,Final Inspection,2025-01-02 04:03:00,A,Line-4,OP-14,,,None,1
+Batch-109,Raw Material Inspection,2025-01-02 04:25:00,A,Line-4,OP-03,,,None,0
+Batch-109,Magnetization,2025-01-02 04:40:00,A,Line-2,OP-05,,,None,0
+Batch-109,Pressing,2025-01-02 05:17:00,B,Line-4,OP-20,,115.73,None,0
+Batch-110,Sintering,2025-01-01 19:15:00,B,Line-2,OP-01,976.46,,None,0
+Batch-110,Final Inspection,2025-01-01 19:33:00,B,Line-1,OP-04,,,None,0
+Batch-110,Pressing,2025-01-01 20:16:00,A,Line-4,OP-06,,113.61,None,1
+Batch-110,Coating,2025-01-01 20:34:00,A,Line-2,OP-16,,,None,0
+Batch-110,Packaging,2025-01-01 21:09:00,B,Line-2,OP-12,,,Surface Defect,0
+Batch-110,Machining,2025-01-01 21:28:00,C,Line-1,OP-02,,,Low Magnetic Strength,0
+Batch-110,Raw Material Inspection,2025-01-01 21:49:00,C,Line-2,OP-06,,,Low Magnetic Strength,0
+Batch-110,Powder Preparation,2025-01-01 22:19:00,C,Line-4,OP-20,,,Cracks,0
+Batch-110,Magnetization,2025-01-01 22:56:00,C,Line-4,OP-05,,,Cracks,0
+Batch-111,Packaging,2025-01-03 16:48:00,C,Line-1,OP-19,,,None,0
+Batch-111,Machining,2025-01-03 17:09:00,C,Line-2,OP-02,,,None,1
+Batch-111,Pressing,2025-01-03 17:14:00,C,Line-3,OP-13,,93.43,None,0
+Batch-111,Powder Preparation,2025-01-03 17:36:00,C,Line-4,OP-16,,,None,1
+Batch-111,Final Inspection,2025-01-03 17:58:00,B,Line-2,OP-08,,,None,1
+Batch-111,Magnetization,2025-01-03 18:15:00,C,Line-1,OP-18,,,None,0
+Batch-112,Magnetization,2025-01-04 11:30:00,B,Line-2,OP-14,,,None,0
+Batch-112,Sintering,2025-01-04 11:36:00,B,Line-4,OP-02,1111.6,,None,0
+Batch-112,Raw Material Inspection,2025-01-04 12:18:00,B,Line-1,OP-04,,,None,0
+Batch-112,Packaging,2025-01-04 12:23:00,A,Line-4,OP-14,,,None,0
+Batch-112,Machining,2025-01-04 12:54:00,B,Line-4,OP-04,,,Low Magnetic Strength,0
+Batch-112,Pressing,2025-01-04 13:18:00,C,Line-4,OP-16,,99.39,None,0
+Batch-112,Coating,2025-01-04 13:48:00,A,Line-4,OP-07,,,Low Magnetic Strength,0
+Batch-112,Powder Preparation,2025-01-04 14:18:00,A,Line-2,OP-05,,,Cracks,0
+Batch-112,Final Inspection,2025-01-04 14:29:00,C,Line-1,OP-07,,,None,0
+Batch-113,Coating,2025-01-03 04:50:00,C,Line-3,OP-05,,,None,1
+Batch-113,Magnetization,2025-01-03 04:59:00,C,Line-4,OP-13,,,None,0
+Batch-113,Pressing,2025-01-03 05:24:00,A,Line-3,OP-05,,101.6,None,0
+Batch-113,Sintering,2025-01-03 05:48:00,A,Line-2,OP-15,929.31,,Dimensional Error,0
+Batch-113,Final Inspection,2025-01-03 06:05:00,C,Line-4,OP-05,,,None,0
+Batch-113,Packaging,2025-01-03 06:25:00,A,Line-2,OP-02,,,Dimensional Error,1
+Batch-113,Raw Material Inspection,2025-01-03 07:03:00,C,Line-1,OP-12,,,Dimensional Error,0
+Batch-114,Pressing,2025-01-03 09:45:00,C,Line-1,OP-12,,113.6,None,0
+Batch-114,Machining,2025-01-03 10:22:00,C,Line-3,OP-01,,,None,0
+Batch-114,Packaging,2025-01-03 11:07:00,B,Line-2,OP-17,,,Surface Defect,0
+Batch-114,Coating,2025-01-03 11:17:00,B,Line-4,OP-11,,,Dimensional Error,0
+Batch-114,Final Inspection,2025-01-03 11:30:00,C,Line-3,OP-03,,,None,0
+Batch-114,Raw Material Inspection,2025-01-03 11:51:00,A,Line-4,OP-03,,,None,0
+Batch-114,Magnetization,2025-01-03 12:20:00,B,Line-3,OP-03,,,None,0
+Batch-115,Packaging,2025-01-03 15:38:00,B,Line-4,OP-01,,,Cracks,0
+Batch-115,Pressing,2025-01-03 16:22:00,C,Line-1,OP-13,,82.37,None,0
+Batch-115,Raw Material Inspection,2025-01-03 16:33:00,C,Line-2,OP-14,,,Surface Defect,1
+Batch-115,Sintering,2025-01-03 17:06:00,B,Line-2,OP-05,973.42,,None,0
+Batch-115,Machining,2025-01-03 17:45:00,A,Line-2,OP-17,,,Cracks,0
+Batch-115,Final Inspection,2025-01-03 17:51:00,C,Line-2,OP-04,,,None,0
+Batch-115,Coating,2025-01-03 18:33:00,B,Line-4,OP-12,,,None,0
+Batch-116,Powder Preparation,2025-01-04 08:42:00,A,Line-1,OP-03,,,Low Magnetic Strength,0
+Batch-116,Raw Material Inspection,2025-01-04 09:02:00,A,Line-2,OP-06,,,None,1
+Batch-116,Machining,2025-01-04 09:20:00,A,Line-1,OP-15,,,Low Magnetic Strength,0
+Batch-116,Final Inspection,2025-01-04 09:44:00,C,Line-4,OP-10,,,None,0
+Batch-116,Sintering,2025-01-04 10:21:00,B,Line-3,OP-11,1079.27,,None,0
+Batch-116,Coating,2025-01-04 10:49:00,C,Line-2,OP-04,,,None,0
+Batch-116,Pressing,2025-01-04 11:05:00,C,Line-1,OP-13,,90.94,None,0
+Batch-117,Packaging,2025-01-03 21:14:00,C,Line-3,OP-14,,,None,0
+Batch-117,Coating,2025-01-03 21:33:00,B,Line-2,OP-14,,,None,0
+Batch-117,Magnetization,2025-01-03 22:03:00,A,Line-1,OP-03,,,Cracks,0
+Batch-117,Machining,2025-01-03 22:22:00,A,Line-1,OP-04,,,None,0
+Batch-117,Raw Material Inspection,2025-01-03 22:44:00,A,Line-1,OP-12,,,Low Magnetic Strength,1
+Batch-117,Powder Preparation,2025-01-03 22:58:00,B,Line-2,OP-18,,,None,0
+Batch-118,Magnetization,2025-01-02 06:48:00,B,Line-4,OP-07,,,None,0
+Batch-118,Machining,2025-01-02 06:57:00,A,Line-4,OP-15,,,None,0
+Batch-118,Raw Material Inspection,2025-01-02 07:25:00,A,Line-2,OP-18,,,None,0
+Batch-118,Powder Preparation,2025-01-02 07:40:00,C,Line-2,OP-15,,,None,0
+Batch-118,Packaging,2025-01-02 08:25:00,C,Line-4,OP-16,,,None,0
+Batch-118,Final Inspection,2025-01-02 08:38:00,B,Line-2,OP-12,,,Dimensional Error,1
+Batch-118,Coating,2025-01-02 08:56:00,B,Line-2,OP-08,,,None,0
+Batch-118,Pressing,2025-01-02 09:29:00,C,Line-3,OP-15,,101.13,None,0
+Batch-118,Sintering,2025-01-02 09:47:00,B,Line-3,OP-11,1133.86,,None,0
+Batch-119,Final Inspection,2025-01-01 20:08:00,A,Line-3,OP-19,,,None,0
+Batch-119,Packaging,2025-01-01 20:14:00,C,Line-1,OP-20,,,None,0
+Batch-119,Magnetization,2025-01-01 20:34:00,C,Line-3,OP-13,,,Dimensional Error,0
+Batch-119,Raw Material Inspection,2025-01-01 21:05:00,A,Line-1,OP-18,,,None,0
+Batch-119,Pressing,2025-01-01 21:25:00,C,Line-2,OP-13,,119.0,None,0
+Batch-119,Sintering,2025-01-01 22:04:00,B,Line-2,OP-20,1184.02,,None,0
+Batch-119,Powder Preparation,2025-01-01 22:27:00,A,Line-2,OP-17,,,Low Magnetic Strength,0
+Batch-119,Coating,2025-01-01 22:34:00,B,Line-1,OP-19,,,None,0
+Batch-120,Magnetization,2025-01-03 08:22:00,A,Line-2,OP-06,,,None,0
+Batch-120,Packaging,2025-01-03 08:45:00,C,Line-4,OP-11,,,None,0
+Batch-120,Powder Preparation,2025-01-03 08:55:00,C,Line-2,OP-02,,,None,0
+Batch-120,Sintering,2025-01-03 09:15:00,B,Line-3,OP-10,1084.71,,None,0
+Batch-120,Machining,2025-01-03 09:55:00,A,Line-4,OP-02,,,Low Magnetic Strength,1
+Batch-120,Raw Material Inspection,2025-01-03 10:13:00,A,Line-4,OP-03,,,None,0
+Batch-121,Pressing,2025-01-01 17:48:00,C,Line-4,OP-07,,101.45,None,0
+Batch-121,Packaging,2025-01-01 18:32:00,A,Line-3,OP-09,,,Surface Defect,0
+Batch-121,Coating,2025-01-01 18:49:00,A,Line-1,OP-16,,,Dimensional Error,1
+Batch-121,Machining,2025-01-01 19:30:00,A,Line-4,OP-17,,,None,0
+Batch-121,Sintering,2025-01-01 20:12:00,C,Line-3,OP-16,1024.13,,Dimensional Error,0
+Batch-121,Raw Material Inspection,2025-01-01 20:25:00,C,Line-1,OP-08,,,Low Magnetic Strength,0
+Batch-122,Raw Material Inspection,2025-01-03 22:42:00,A,Line-1,OP-19,,,Low Magnetic Strength,1
+Batch-122,Pressing,2025-01-03 22:51:00,B,Line-3,OP-11,,112.27,Cracks,0
+Batch-122,Final Inspection,2025-01-03 23:01:00,A,Line-1,OP-20,,,None,0
+Batch-122,Sintering,2025-01-03 23:09:00,A,Line-2,OP-14,1117.85,,Surface Defect,1
+Batch-122,Machining,2025-01-03 23:30:00,B,Line-2,OP-02,,,None,0
+Batch-122,Coating,2025-01-04 00:03:00,A,Line-2,OP-18,,,None,0
+Batch-122,Magnetization,2025-01-04 00:39:00,C,Line-1,OP-01,,,Low Magnetic Strength,0
+Batch-122,Packaging,2025-01-04 00:53:00,B,Line-1,OP-02,,,None,0
+Batch-123,Coating,2025-01-02 18:33:00,B,Line-4,OP-01,,,Low Magnetic Strength,0
+Batch-123,Final Inspection,2025-01-02 18:41:00,B,Line-2,OP-10,,,Dimensional Error,1
+Batch-123,Pressing,2025-01-02 19:09:00,A,Line-2,OP-11,,118.08,Low Magnetic Strength,0
+Batch-123,Sintering,2025-01-02 19:16:00,A,Line-2,OP-18,1167.79,,None,0
+Batch-123,Powder Preparation,2025-01-02 19:23:00,B,Line-3,OP-20,,,None,1
+Batch-123,Raw Material Inspection,2025-01-02 19:29:00,C,Line-1,OP-07,,,None,0
+Batch-124,Machining,2025-01-04 17:58:00,A,Line-3,OP-12,,,None,0
+Batch-124,Sintering,2025-01-04 18:23:00,A,Line-1,OP-18,906.21,,None,0
+Batch-124,Raw Material Inspection,2025-01-04 18:33:00,C,Line-1,OP-14,,,Dimensional Error,0
+Batch-124,Magnetization,2025-01-04 19:03:00,B,Line-3,OP-12,,,None,1
+Batch-124,Coating,2025-01-04 19:42:00,A,Line-1,OP-02,,,None,0
+Batch-124,Final Inspection,2025-01-04 20:04:00,A,Line-1,OP-07,,,None,0
+Batch-125,Sintering,2025-01-02 16:13:00,A,Line-3,OP-10,1043.88,,Surface Defect,0
+Batch-125,Magnetization,2025-01-02 16:27:00,B,Line-1,OP-08,,,None,0
+Batch-125,Packaging,2025-01-02 16:32:00,C,Line-2,OP-10,,,None,0
+Batch-125,Machining,2025-01-02 16:46:00,A,Line-2,OP-08,,,None,0
+Batch-125,Coating,2025-01-02 16:55:00,B,Line-4,OP-20,,,None,1
+Batch-125,Pressing,2025-01-02 17:03:00,A,Line-1,OP-07,,103.34,None,0
+Batch-126,Final Inspection,2025-01-03 08:55:00,B,Line-4,OP-15,,,Cracks,0
+Batch-126,Packaging,2025-01-03 09:20:00,C,Line-3,OP-17,,,Cracks,1
+Batch-126,Pressing,2025-01-03 09:32:00,A,Line-4,OP-14,,85.71,Cracks,0
+Batch-126,Coating,2025-01-03 09:46:00,C,Line-2,OP-16,,,Low Magnetic Strength,0
+Batch-126,Magnetization,2025-01-03 10:29:00,A,Line-2,OP-10,,,None,0
+Batch-126,Sintering,2025-01-03 11:07:00,A,Line-4,OP-03,1043.18,,None,0
+Batch-126,Powder Preparation,2025-01-03 11:18:00,C,Line-3,OP-03,,,Cracks,0
+Batch-127,Raw Material Inspection,2025-01-03 17:50:00,C,Line-2,OP-01,,,None,0
+Batch-127,Packaging,2025-01-03 18:35:00,C,Line-1,OP-02,,,None,1
+Batch-127,Pressing,2025-01-03 18:43:00,C,Line-1,OP-12,,108.85,Cracks,1
+Batch-127,Final Inspection,2025-01-03 19:25:00,C,Line-3,OP-11,,,None,0
+Batch-127,Coating,2025-01-03 19:33:00,B,Line-4,OP-19,,,Cracks,1
+Batch-127,Magnetization,2025-01-03 20:03:00,A,Line-3,OP-17,,,None,0
+Batch-127,Powder Preparation,2025-01-03 20:40:00,B,Line-1,OP-02,,,None,1
+Batch-128,Pressing,2025-01-03 15:16:00,A,Line-4,OP-15,,100.11,Low Magnetic Strength,1
+Batch-128,Machining,2025-01-03 15:21:00,B,Line-4,OP-16,,,None,1
+Batch-128,Packaging,2025-01-03 15:37:00,C,Line-1,OP-18,,,None,0
+Batch-128,Magnetization,2025-01-03 15:56:00,B,Line-1,OP-13,,,Cracks,0
+Batch-128,Powder Preparation,2025-01-03 16:38:00,A,Line-4,OP-09,,,None,0
+Batch-128,Final Inspection,2025-01-03 16:46:00,A,Line-4,OP-08,,,Cracks,0
+Batch-129,Final Inspection,2025-01-03 15:11:00,C,Line-2,OP-17,,,None,0
+Batch-129,Magnetization,2025-01-03 15:20:00,C,Line-4,OP-09,,,None,0
+Batch-129,Packaging,2025-01-03 15:32:00,C,Line-2,OP-17,,,None,0
+Batch-129,Coating,2025-01-03 15:54:00,A,Line-2,OP-16,,,None,0
+Batch-129,Powder Preparation,2025-01-03 16:22:00,A,Line-1,OP-08,,,None,0
+Batch-129,Sintering,2025-01-03 16:56:00,A,Line-1,OP-18,1070.13,,None,0
+Batch-129,Pressing,2025-01-03 17:08:00,A,Line-2,OP-03,,81.65,Dimensional Error,0
+Batch-130,Packaging,2025-01-03 15:17:00,A,Line-4,OP-13,,,None,0
+Batch-130,Pressing,2025-01-03 15:30:00,A,Line-4,OP-14,,108.56,None,0
+Batch-130,Sintering,2025-01-03 15:52:00,C,Line-1,OP-16,900.17,,None,1
+Batch-130,Raw Material Inspection,2025-01-03 16:31:00,C,Line-1,OP-03,,,Cracks,0
+Batch-130,Machining,2025-01-03 16:51:00,B,Line-3,OP-16,,,Low Magnetic Strength,0
+Batch-130,Coating,2025-01-03 17:32:00,B,Line-2,OP-04,,,None,0
+Batch-130,Final Inspection,2025-01-03 17:53:00,B,Line-2,OP-09,,,Surface Defect,0
+Batch-130,Magnetization,2025-01-03 18:11:00,A,Line-2,OP-01,,,None,0
+Batch-130,Powder Preparation,2025-01-03 18:53:00,C,Line-1,OP-10,,,Low Magnetic Strength,0
+Batch-131,Final Inspection,2025-01-03 04:14:00,B,Line-1,OP-18,,,None,0
+Batch-131,Machining,2025-01-03 04:49:00,A,Line-4,OP-08,,,None,0
+Batch-131,Powder Preparation,2025-01-03 05:14:00,A,Line-2,OP-10,,,None,0
+Batch-131,Sintering,2025-01-03 05:21:00,A,Line-3,OP-18,965.96,,None,0
+Batch-131,Pressing,2025-01-03 05:42:00,B,Line-1,OP-05,,96.99,Cracks,0
+Batch-131,Raw Material Inspection,2025-01-03 05:55:00,A,Line-2,OP-19,,,Dimensional Error,0
+Batch-131,Magnetization,2025-01-03 06:35:00,C,Line-3,OP-14,,,None,0
+Batch-131,Packaging,2025-01-03 06:48:00,C,Line-3,OP-07,,,None,0
+Batch-131,Coating,2025-01-03 07:22:00,A,Line-4,OP-09,,,None,0
+Batch-132,Powder Preparation,2025-01-04 11:39:00,A,Line-2,OP-07,,,Low Magnetic Strength,0
+Batch-132,Raw Material Inspection,2025-01-04 12:13:00,C,Line-2,OP-16,,,None,0
+Batch-132,Final Inspection,2025-01-04 12:29:00,B,Line-4,OP-16,,,None,1
+Batch-132,Sintering,2025-01-04 13:00:00,A,Line-1,OP-09,1068.23,,None,0
+Batch-132,Pressing,2025-01-04 13:20:00,B,Line-4,OP-19,,96.51,None,0
+Batch-132,Magnetization,2025-01-04 13:59:00,C,Line-4,OP-05,,,None,0
+Batch-132,Machining,2025-01-04 14:13:00,B,Line-1,OP-09,,,None,0
+Batch-132,Coating,2025-01-04 14:18:00,C,Line-1,OP-04,,,None,0
+Batch-133,Sintering,2025-01-02 15:59:00,A,Line-4,OP-18,1018.46,,None,0
+Batch-133,Raw Material Inspection,2025-01-02 16:19:00,B,Line-4,OP-01,,,Cracks,0
+Batch-133,Coating,2025-01-02 16:57:00,A,Line-1,OP-20,,,None,1
+Batch-133,Pressing,2025-01-02 17:30:00,A,Line-3,OP-20,,112.36,None,0
+Batch-133,Packaging,2025-01-02 18:00:00,C,Line-2,OP-06,,,None,0
+Batch-133,Powder Preparation,2025-01-02 18:30:00,A,Line-4,OP-04,,,None,0
+Batch-133,Machining,2025-01-02 19:00:00,A,Line-1,OP-19,,,None,0
+Batch-134,Raw Material Inspection,2025-01-03 06:11:00,B,Line-3,OP-15,,,None,0
+Batch-134,Pressing,2025-01-03 06:18:00,A,Line-4,OP-13,,92.8,None,1
+Batch-134,Final Inspection,2025-01-03 07:03:00,B,Line-3,OP-15,,,None,0
+Batch-134,Packaging,2025-01-03 07:17:00,C,Line-4,OP-15,,,None,0
+Batch-134,Coating,2025-01-03 07:44:00,B,Line-2,OP-02,,,Dimensional Error,0
+Batch-134,Magnetization,2025-01-03 07:55:00,C,Line-1,OP-16,,,None,1
+Batch-134,Powder Preparation,2025-01-03 08:25:00,C,Line-1,OP-20,,,None,0
+Batch-135,Packaging,2025-01-04 16:20:00,B,Line-2,OP-05,,,Low Magnetic Strength,0
+Batch-135,Machining,2025-01-04 16:48:00,B,Line-1,OP-19,,,None,1
+Batch-135,Final Inspection,2025-01-04 16:54:00,B,Line-3,OP-04,,,None,0
+Batch-135,Sintering,2025-01-04 17:11:00,B,Line-3,OP-08,1184.71,,Surface Defect,0
+Batch-135,Powder Preparation,2025-01-04 17:52:00,B,Line-3,OP-16,,,None,0
+Batch-135,Raw Material Inspection,2025-01-04 18:22:00,C,Line-4,OP-18,,,None,0
+Batch-135,Pressing,2025-01-04 18:38:00,C,Line-3,OP-12,,99.68,Low Magnetic Strength,0
+Batch-136,Coating,2025-01-02 07:40:00,A,Line-4,OP-02,,,None,0
+Batch-136,Machining,2025-01-02 07:57:00,A,Line-3,OP-16,,,None,0
+Batch-136,Magnetization,2025-01-02 08:34:00,B,Line-2,OP-12,,,None,0
+Batch-136,Pressing,2025-01-02 09:14:00,A,Line-4,OP-15,,110.29,None,0
+Batch-136,Final Inspection,2025-01-02 09:55:00,C,Line-3,OP-13,,,None,1
+Batch-136,Raw Material Inspection,2025-01-02 10:35:00,B,Line-4,OP-10,,,None,0
+Batch-137,Machining,2025-01-01 16:19:00,B,Line-1,OP-14,,,None,0
+Batch-137,Pressing,2025-01-01 16:56:00,A,Line-2,OP-08,,87.87,None,0
+Batch-137,Sintering,2025-01-01 17:08:00,A,Line-1,OP-01,998.32,,None,0
+Batch-137,Coating,2025-01-01 17:36:00,C,Line-2,OP-11,,,Surface Defect,0
+Batch-137,Raw Material Inspection,2025-01-01 18:12:00,A,Line-4,OP-15,,,None,1
+Batch-137,Packaging,2025-01-01 18:38:00,C,Line-3,OP-04,,,Low Magnetic Strength,0
+Batch-138,Packaging,2025-01-02 19:19:00,B,Line-4,OP-10,,,None,1
+Batch-138,Raw Material Inspection,2025-01-02 20:02:00,A,Line-1,OP-05,,,Low Magnetic Strength,0
+Batch-138,Coating,2025-01-02 20:40:00,C,Line-2,OP-19,,,None,0
+Batch-138,Final Inspection,2025-01-02 21:16:00,A,Line-1,OP-16,,,None,0
+Batch-138,Pressing,2025-01-02 21:44:00,B,Line-4,OP-18,,84.81,Low Magnetic Strength,0
+Batch-138,Powder Preparation,2025-01-02 22:02:00,A,Line-3,OP-01,,,None,0
+Batch-138,Machining,2025-01-02 22:35:00,A,Line-3,OP-08,,,None,0
+Batch-139,Sintering,2025-01-03 05:39:00,A,Line-2,OP-09,1083.39,,None,0
+Batch-139,Packaging,2025-01-03 05:47:00,C,Line-1,OP-05,,,None,0
+Batch-139,Final Inspection,2025-01-03 06:31:00,C,Line-3,OP-14,,,None,0
+Batch-139,Pressing,2025-01-03 07:05:00,C,Line-2,OP-07,,86.97,None,1
+Batch-139,Machining,2025-01-03 07:25:00,A,Line-3,OP-04,,,None,0
+Batch-139,Coating,2025-01-03 07:57:00,A,Line-4,OP-13,,,None,0
+Batch-139,Powder Preparation,2025-01-03 08:38:00,C,Line-1,OP-04,,,None,0
+Batch-139,Raw Material Inspection,2025-01-03 09:03:00,C,Line-3,OP-02,,,Cracks,0
+Batch-140,Coating,2025-01-01 17:23:00,A,Line-2,OP-03,,,None,0
+Batch-140,Powder Preparation,2025-01-01 17:39:00,A,Line-3,OP-04,,,None,0
+Batch-140,Pressing,2025-01-01 17:51:00,A,Line-1,OP-05,,87.4,None,0
+Batch-140,Raw Material Inspection,2025-01-01 18:22:00,C,Line-3,OP-19,,,None,0
+Batch-140,Final Inspection,2025-01-01 19:07:00,B,Line-1,OP-01,,,None,1
+Batch-140,Packaging,2025-01-01 19:45:00,A,Line-4,OP-12,,,None,1
+Batch-141,Sintering,2025-01-04 12:20:00,C,Line-3,OP-10,1162.94,,None,0
+Batch-141,Packaging,2025-01-04 12:59:00,C,Line-4,OP-14,,,None,0
+Batch-141,Powder Preparation,2025-01-04 13:07:00,C,Line-3,OP-08,,,Dimensional Error,0
+Batch-141,Magnetization,2025-01-04 13:30:00,C,Line-1,OP-10,,,Cracks,0
+Batch-141,Final Inspection,2025-01-04 13:47:00,B,Line-3,OP-16,,,None,0
+Batch-141,Pressing,2025-01-04 14:16:00,B,Line-1,OP-07,,102.65,Dimensional Error,0
+Batch-141,Coating,2025-01-04 14:53:00,A,Line-2,OP-07,,,None,0
+Batch-141,Raw Material Inspection,2025-01-04 15:29:00,A,Line-4,OP-20,,,None,0
+Batch-142,Packaging,2025-01-01 12:01:00,B,Line-4,OP-05,,,None,0
+Batch-142,Final Inspection,2025-01-01 12:10:00,C,Line-3,OP-15,,,Cracks,0
+Batch-142,Powder Preparation,2025-01-01 12:17:00,C,Line-2,OP-12,,,None,1
+Batch-142,Magnetization,2025-01-01 12:26:00,A,Line-1,OP-17,,,Dimensional Error,0
+Batch-142,Raw Material Inspection,2025-01-01 13:00:00,C,Line-3,OP-08,,,None,0
+Batch-142,Pressing,2025-01-01 13:45:00,B,Line-2,OP-02,,81.48,None,0
+Batch-143,Powder Preparation,2025-01-01 17:42:00,A,Line-3,OP-08,,,None,0
+Batch-143,Final Inspection,2025-01-01 18:18:00,A,Line-1,OP-19,,,Dimensional Error,0
+Batch-143,Magnetization,2025-01-01 18:46:00,A,Line-3,OP-04,,,None,1
+Batch-143,Coating,2025-01-01 19:02:00,B,Line-2,OP-17,,,None,0
+Batch-143,Packaging,2025-01-01 19:11:00,C,Line-2,OP-11,,,None,1
+Batch-143,Sintering,2025-01-01 19:35:00,C,Line-4,OP-01,1006.77,,Cracks,0
+Batch-143,Pressing,2025-01-01 19:43:00,C,Line-3,OP-06,,115.73,Cracks,1
+Batch-143,Machining,2025-01-01 19:55:00,C,Line-4,OP-17,,,None,1
+Batch-143,Raw Material Inspection,2025-01-01 20:02:00,C,Line-1,OP-14,,,None,0
+Batch-144,Machining,2025-01-02 01:38:00,C,Line-3,OP-01,,,None,0
+Batch-144,Sintering,2025-01-02 02:15:00,C,Line-4,OP-12,1010.65,,None,0
+Batch-144,Magnetization,2025-01-02 02:48:00,A,Line-3,OP-12,,,None,0
+Batch-144,Final Inspection,2025-01-02 02:57:00,A,Line-3,OP-05,,,None,0
+Batch-144,Powder Preparation,2025-01-02 03:33:00,A,Line-2,OP-09,,,None,1
+Batch-144,Coating,2025-01-02 03:41:00,B,Line-1,OP-03,,,None,0
+Batch-145,Sintering,2025-01-04 18:32:00,B,Line-1,OP-16,933.14,,None,0
+Batch-145,Magnetization,2025-01-04 18:59:00,A,Line-3,OP-03,,,None,0
+Batch-145,Pressing,2025-01-04 19:20:00,C,Line-3,OP-13,,111.75,Cracks,0
+Batch-145,Machining,2025-01-04 19:33:00,A,Line-1,OP-14,,,Low Magnetic Strength,0
+Batch-145,Packaging,2025-01-04 20:09:00,B,Line-4,OP-03,,,Low Magnetic Strength,0
+Batch-145,Raw Material Inspection,2025-01-04 20:53:00,B,Line-2,OP-01,,,None,0
+Batch-146,Packaging,2025-01-02 21:41:00,A,Line-2,OP-17,,,None,1
+Batch-146,Sintering,2025-01-02 22:04:00,A,Line-4,OP-16,983.25,,None,0
+Batch-146,Pressing,2025-01-02 22:11:00,C,Line-3,OP-02,,88.2,Dimensional Error,1
+Batch-146,Raw Material Inspection,2025-01-02 22:53:00,B,Line-2,OP-02,,,None,1
+Batch-146,Magnetization,2025-01-02 23:06:00,B,Line-3,OP-20,,,None,0
+Batch-146,Coating,2025-01-02 23:32:00,C,Line-1,OP-14,,,None,0
+Batch-146,Machining,2025-01-03 00:17:00,C,Line-3,OP-17,,,Surface Defect,0
+Batch-147,Pressing,2025-01-04 03:56:00,C,Line-3,OP-11,,110.09,None,0
+Batch-147,Final Inspection,2025-01-04 04:04:00,A,Line-2,OP-01,,,Low Magnetic Strength,0
+Batch-147,Magnetization,2025-01-04 04:14:00,A,Line-1,OP-11,,,Low Magnetic Strength,0
+Batch-147,Machining,2025-01-04 04:27:00,B,Line-2,OP-07,,,Low Magnetic Strength,0
+Batch-147,Powder Preparation,2025-01-04 04:45:00,C,Line-3,OP-04,,,None,0
+Batch-147,Packaging,2025-01-04 05:22:00,B,Line-3,OP-14,,,None,0
+Batch-147,Coating,2025-01-04 05:46:00,B,Line-3,OP-01,,,Low Magnetic Strength,0
+Batch-148,Packaging,2025-01-03 07:11:00,C,Line-1,OP-15,,,Low Magnetic Strength,0
+Batch-148,Coating,2025-01-03 07:25:00,B,Line-4,OP-13,,,None,0
+Batch-148,Magnetization,2025-01-03 07:36:00,C,Line-2,OP-06,,,None,0
+Batch-148,Powder Preparation,2025-01-03 07:55:00,A,Line-2,OP-02,,,None,0
+Batch-148,Machining,2025-01-03 08:25:00,B,Line-3,OP-17,,,None,1
+Batch-148,Pressing,2025-01-03 08:53:00,C,Line-1,OP-06,,83.99,None,0
+Batch-149,Machining,2025-01-03 18:57:00,C,Line-4,OP-13,,,None,0
+Batch-149,Coating,2025-01-03 19:38:00,B,Line-2,OP-04,,,None,0
+Batch-149,Raw Material Inspection,2025-01-03 20:09:00,C,Line-4,OP-08,,,None,0
+Batch-149,Sintering,2025-01-03 20:43:00,A,Line-1,OP-04,1058.84,,None,0
+Batch-149,Pressing,2025-01-03 20:58:00,B,Line-4,OP-12,,99.54,Low Magnetic Strength,0
+Batch-149,Magnetization,2025-01-03 21:40:00,A,Line-2,OP-10,,,None,0
+Batch-150,Magnetization,2025-01-01 17:57:00,A,Line-4,OP-16,,,None,0
+Batch-150,Machining,2025-01-01 18:03:00,B,Line-3,OP-04,,,None,0
+Batch-150,Pressing,2025-01-01 18:14:00,C,Line-3,OP-18,,90.71,None,0
+Batch-150,Powder Preparation,2025-01-01 18:46:00,A,Line-4,OP-17,,,None,0
+Batch-150,Packaging,2025-01-01 19:30:00,B,Line-3,OP-07,,,None,0
+Batch-150,Final Inspection,2025-01-01 19:39:00,A,Line-2,OP-14,,,None,0
+Batch-150,Sintering,2025-01-01 19:55:00,C,Line-4,OP-01,929.76,,Dimensional Error,0
+Batch-151,Sintering,2025-01-03 05:28:00,A,Line-2,OP-12,1078.21,,None,1
+Batch-151,Final Inspection,2025-01-03 06:00:00,C,Line-3,OP-14,,,Low Magnetic Strength,0
+Batch-151,Powder Preparation,2025-01-03 06:35:00,C,Line-1,OP-10,,,None,0
+Batch-151,Machining,2025-01-03 07:06:00,B,Line-1,OP-12,,,Cracks,0
+Batch-151,Raw Material Inspection,2025-01-03 07:36:00,B,Line-1,OP-06,,,None,0
+Batch-151,Magnetization,2025-01-03 07:59:00,A,Line-2,OP-18,,,None,0
+Batch-151,Pressing,2025-01-03 08:06:00,B,Line-3,OP-19,,94.42,None,0
+Batch-151,Packaging,2025-01-03 08:39:00,A,Line-2,OP-13,,,Cracks,0
+Batch-152,Sintering,2025-01-04 00:55:00,C,Line-4,OP-03,974.93,,None,0
+Batch-152,Powder Preparation,2025-01-04 01:29:00,C,Line-1,OP-20,,,None,0
+Batch-152,Raw Material Inspection,2025-01-04 02:08:00,B,Line-2,OP-19,,,None,0
+Batch-152,Machining,2025-01-04 02:26:00,A,Line-4,OP-03,,,None,0
+Batch-152,Magnetization,2025-01-04 02:31:00,C,Line-3,OP-16,,,None,0
+Batch-152,Coating,2025-01-04 03:09:00,A,Line-4,OP-03,,,None,1
+Batch-152,Final Inspection,2025-01-04 03:14:00,C,Line-2,OP-06,,,Surface Defect,0
+Batch-153,Sintering,2025-01-02 08:59:00,C,Line-1,OP-15,957.21,,None,0
+Batch-153,Magnetization,2025-01-02 09:18:00,A,Line-2,OP-06,,,None,0
+Batch-153,Final Inspection,2025-01-02 09:45:00,B,Line-1,OP-09,,,None,0
+Batch-153,Pressing,2025-01-02 10:11:00,A,Line-2,OP-01,,108.01,None,1
+Batch-153,Powder Preparation,2025-01-02 10:47:00,B,Line-4,OP-09,,,None,1
+Batch-153,Machining,2025-01-02 11:20:00,C,Line-1,OP-13,,,None,0
+Batch-153,Packaging,2025-01-02 11:25:00,A,Line-4,OP-15,,,Cracks,0
+Batch-154,Magnetization,2025-01-03 23:03:00,B,Line-2,OP-02,,,None,0
+Batch-154,Pressing,2025-01-03 23:47:00,B,Line-3,OP-08,,91.51,None,0
+Batch-154,Machining,2025-01-04 00:28:00,A,Line-2,OP-06,,,None,0
+Batch-154,Packaging,2025-01-04 00:47:00,B,Line-2,OP-15,,,None,0
+Batch-154,Final Inspection,2025-01-04 01:17:00,A,Line-3,OP-14,,,None,0
+Batch-154,Coating,2025-01-04 01:51:00,A,Line-4,OP-12,,,None,0
+Batch-155,Machining,2025-01-03 04:05:00,C,Line-3,OP-18,,,Dimensional Error,1
+Batch-155,Magnetization,2025-01-03 04:33:00,A,Line-3,OP-17,,,Cracks,0
+Batch-155,Sintering,2025-01-03 04:44:00,C,Line-2,OP-05,906.57,,Dimensional Error,0
+Batch-155,Coating,2025-01-03 05:27:00,C,Line-3,OP-12,,,None,0
+Batch-155,Final Inspection,2025-01-03 05:46:00,B,Line-4,OP-04,,,Cracks,0
+Batch-155,Raw Material Inspection,2025-01-03 06:25:00,B,Line-4,OP-20,,,Cracks,0
+Batch-155,Packaging,2025-01-03 06:34:00,A,Line-3,OP-03,,,None,0
+Batch-156,Pressing,2025-01-01 22:01:00,A,Line-4,OP-09,,110.46,None,0
+Batch-156,Coating,2025-01-01 22:43:00,B,Line-3,OP-15,,,Low Magnetic Strength,0
+Batch-156,Packaging,2025-01-01 22:48:00,C,Line-4,OP-14,,,None,0
+Batch-156,Final Inspection,2025-01-01 23:22:00,C,Line-2,OP-03,,,None,0
+Batch-156,Sintering,2025-01-02 00:05:00,B,Line-3,OP-13,1052.12,,None,0
+Batch-156,Powder Preparation,2025-01-02 00:35:00,C,Line-4,OP-11,,,Low Magnetic Strength,0
+Batch-156,Magnetization,2025-01-02 00:44:00,C,Line-4,OP-14,,,Low Magnetic Strength,0
+Batch-156,Machining,2025-01-02 01:14:00,A,Line-3,OP-04,,,None,0
+Batch-156,Raw Material Inspection,2025-01-02 01:25:00,A,Line-1,OP-05,,,Dimensional Error,0
+Batch-157,Machining,2025-01-02 12:55:00,A,Line-4,OP-14,,,None,0
+Batch-157,Pressing,2025-01-02 13:34:00,A,Line-1,OP-02,,89.37,Dimensional Error,0
+Batch-157,Final Inspection,2025-01-02 13:45:00,C,Line-4,OP-18,,,None,0
+Batch-157,Magnetization,2025-01-02 13:52:00,A,Line-1,OP-12,,,Cracks,1
+Batch-157,Packaging,2025-01-02 14:23:00,B,Line-1,OP-16,,,None,0
+Batch-157,Sintering,2025-01-02 14:32:00,C,Line-1,OP-08,965.38,,None,0
+Batch-157,Powder Preparation,2025-01-02 14:51:00,A,Line-2,OP-11,,,None,0
+Batch-158,Final Inspection,2025-01-01 09:34:00,A,Line-4,OP-14,,,Cracks,0
+Batch-158,Coating,2025-01-01 10:00:00,C,Line-2,OP-13,,,Low Magnetic Strength,0
+Batch-158,Packaging,2025-01-01 10:10:00,A,Line-4,OP-13,,,Surface Defect,0
+Batch-158,Powder Preparation,2025-01-01 10:19:00,A,Line-2,OP-18,,,None,0
+Batch-158,Magnetization,2025-01-01 10:24:00,C,Line-1,OP-05,,,None,1
+Batch-158,Machining,2025-01-01 11:04:00,C,Line-4,OP-17,,,None,0
+Batch-158,Raw Material Inspection,2025-01-01 11:48:00,C,Line-1,OP-16,,,Cracks,0
+Batch-158,Pressing,2025-01-01 12:28:00,A,Line-2,OP-13,,81.91,Cracks,0
+Batch-159,Packaging,2025-01-02 20:20:00,C,Line-2,OP-17,,,Cracks,1
+Batch-159,Coating,2025-01-02 21:02:00,A,Line-2,OP-08,,,None,0
+Batch-159,Raw Material Inspection,2025-01-02 21:41:00,B,Line-4,OP-17,,,None,0
+Batch-159,Final Inspection,2025-01-02 22:09:00,B,Line-4,OP-16,,,None,1
+Batch-159,Powder Preparation,2025-01-02 22:26:00,A,Line-4,OP-09,,,None,0
+Batch-159,Pressing,2025-01-02 22:46:00,B,Line-1,OP-02,,85.63,Surface Defect,0
+Batch-160,Sintering,2025-01-03 14:06:00,C,Line-4,OP-12,1023.49,,None,0
+Batch-160,Pressing,2025-01-03 14:42:00,B,Line-1,OP-08,,82.98,None,0
+Batch-160,Final Inspection,2025-01-03 15:15:00,A,Line-3,OP-18,,,None,0
+Batch-160,Packaging,2025-01-03 15:27:00,B,Line-3,OP-18,,,None,0
+Batch-160,Magnetization,2025-01-03 15:47:00,C,Line-4,OP-16,,,None,0
+Batch-160,Coating,2025-01-03 16:02:00,B,Line-2,OP-05,,,Dimensional Error,0
+Batch-160,Machining,2025-01-03 16:42:00,C,Line-4,OP-02,,,None,0
+Batch-160,Powder Preparation,2025-01-03 17:14:00,A,Line-3,OP-16,,,None,0
+Batch-161,Raw Material Inspection,2025-01-03 08:00:00,C,Line-1,OP-15,,,None,1
+Batch-161,Machining,2025-01-03 08:25:00,A,Line-1,OP-11,,,None,0
+Batch-161,Pressing,2025-01-03 08:58:00,B,Line-1,OP-12,,112.42,Surface Defect,0
+Batch-161,Final Inspection,2025-01-03 09:28:00,B,Line-2,OP-03,,,None,0
+Batch-161,Magnetization,2025-01-03 10:09:00,B,Line-4,OP-13,,,Cracks,0
+Batch-161,Powder Preparation,2025-01-03 10:19:00,C,Line-2,OP-13,,,Low Magnetic Strength,0
+Batch-162,Raw Material Inspection,2025-01-04 11:56:00,C,Line-2,OP-18,,,None,1
+Batch-162,Sintering,2025-01-04 12:06:00,A,Line-2,OP-10,1106.98,,None,0
+Batch-162,Magnetization,2025-01-04 12:44:00,C,Line-3,OP-06,,,Surface Defect,0
+Batch-162,Machining,2025-01-04 13:20:00,C,Line-2,OP-08,,,None,0
+Batch-162,Powder Preparation,2025-01-04 13:27:00,A,Line-3,OP-05,,,None,0
+Batch-162,Final Inspection,2025-01-04 13:51:00,C,Line-2,OP-12,,,None,0
+Batch-162,Packaging,2025-01-04 14:17:00,A,Line-2,OP-17,,,Surface Defect,0
+Batch-163,Powder Preparation,2025-01-04 02:57:00,B,Line-2,OP-18,,,None,0
+Batch-163,Packaging,2025-01-04 03:09:00,C,Line-1,OP-16,,,None,1
+Batch-163,Machining,2025-01-04 03:15:00,A,Line-2,OP-16,,,None,1
+Batch-163,Raw Material Inspection,2025-01-04 03:46:00,A,Line-4,OP-18,,,Cracks,0
+Batch-163,Final Inspection,2025-01-04 04:17:00,B,Line-3,OP-10,,,None,0
+Batch-163,Sintering,2025-01-04 04:23:00,B,Line-1,OP-06,922.89,,None,0
+Batch-163,Magnetization,2025-01-04 04:52:00,C,Line-3,OP-19,,,None,0
+Batch-163,Coating,2025-01-04 05:36:00,B,Line-4,OP-11,,,None,0
+Batch-164,Machining,2025-01-01 12:50:00,A,Line-4,OP-01,,,None,0
+Batch-164,Powder Preparation,2025-01-01 13:28:00,A,Line-2,OP-11,,,None,0
+Batch-164,Final Inspection,2025-01-01 13:40:00,A,Line-1,OP-09,,,None,0
+Batch-164,Packaging,2025-01-01 13:49:00,C,Line-4,OP-13,,,None,0
+Batch-164,Sintering,2025-01-01 13:54:00,B,Line-1,OP-06,959.1,,None,0
+Batch-164,Coating,2025-01-01 14:07:00,B,Line-2,OP-11,,,None,0
+Batch-164,Magnetization,2025-01-01 14:13:00,C,Line-1,OP-09,,,Dimensional Error,0
+Batch-164,Raw Material Inspection,2025-01-01 14:45:00,A,Line-1,OP-11,,,None,1
+Batch-164,Pressing,2025-01-01 15:20:00,B,Line-1,OP-09,,107.12,None,0
+Batch-165,Coating,2025-01-02 20:21:00,C,Line-3,OP-01,,,Surface Defect,0
+Batch-165,Machining,2025-01-02 20:31:00,B,Line-4,OP-16,,,None,0
+Batch-165,Magnetization,2025-01-02 20:50:00,A,Line-3,OP-20,,,Surface Defect,0
+Batch-165,Pressing,2025-01-02 21:18:00,C,Line-4,OP-19,,94.57,None,0
+Batch-165,Raw Material Inspection,2025-01-02 21:48:00,A,Line-4,OP-10,,,None,0
+Batch-165,Powder Preparation,2025-01-02 22:25:00,A,Line-2,OP-12,,,None,0
+Batch-165,Final Inspection,2025-01-02 23:04:00,A,Line-4,OP-15,,,None,1
+Batch-165,Sintering,2025-01-02 23:15:00,C,Line-2,OP-15,1192.25,,None,1
+Batch-166,Raw Material Inspection,2025-01-02 16:48:00,B,Line-2,OP-18,,,None,0
+Batch-166,Powder Preparation,2025-01-02 16:58:00,B,Line-2,OP-07,,,None,0
+Batch-166,Sintering,2025-01-02 17:37:00,C,Line-1,OP-12,972.26,,None,0
+Batch-166,Machining,2025-01-02 17:53:00,C,Line-3,OP-01,,,Cracks,0
+Batch-166,Coating,2025-01-02 18:05:00,A,Line-4,OP-20,,,Cracks,0
+Batch-166,Magnetization,2025-01-02 18:29:00,B,Line-2,OP-03,,,Low Magnetic Strength,0
+Batch-166,Packaging,2025-01-02 18:46:00,C,Line-3,OP-12,,,Low Magnetic Strength,0
+Batch-167,Magnetization,2025-01-04 18:58:00,C,Line-2,OP-14,,,None,0
+Batch-167,Coating,2025-01-04 19:08:00,B,Line-2,OP-09,,,Cracks,0
+Batch-167,Raw Material Inspection,2025-01-04 19:28:00,C,Line-3,OP-13,,,None,0
+Batch-167,Final Inspection,2025-01-04 19:51:00,B,Line-1,OP-15,,,Cracks,0
+Batch-167,Pressing,2025-01-04 20:29:00,B,Line-3,OP-03,,105.07,None,0
+Batch-167,Sintering,2025-01-04 20:51:00,C,Line-3,OP-08,1016.99,,None,0
+Batch-167,Packaging,2025-01-04 20:56:00,A,Line-4,OP-07,,,Surface Defect,0
+Batch-168,Pressing,2025-01-04 06:55:00,B,Line-3,OP-10,,118.06,Low Magnetic Strength,0
+Batch-168,Final Inspection,2025-01-04 07:18:00,A,Line-3,OP-06,,,None,0
+Batch-168,Powder Preparation,2025-01-04 07:54:00,B,Line-1,OP-07,,,None,0
+Batch-168,Packaging,2025-01-04 08:22:00,B,Line-4,OP-09,,,None,0
+Batch-168,Machining,2025-01-04 08:56:00,A,Line-4,OP-18,,,None,0
+Batch-168,Sintering,2025-01-04 09:08:00,A,Line-2,OP-17,976.37,,None,0
+Batch-168,Magnetization,2025-01-04 09:25:00,B,Line-1,OP-04,,,None,1
+Batch-169,Machining,2025-01-04 17:31:00,C,Line-2,OP-03,,,None,0
+Batch-169,Final Inspection,2025-01-04 17:46:00,C,Line-4,OP-02,,,Cracks,0
+Batch-169,Pressing,2025-01-04 18:16:00,B,Line-1,OP-03,,88.31,None,0
+Batch-169,Raw Material Inspection,2025-01-04 18:28:00,C,Line-1,OP-18,,,None,0
+Batch-169,Coating,2025-01-04 18:41:00,C,Line-1,OP-10,,,None,0
+Batch-169,Packaging,2025-01-04 18:47:00,C,Line-3,OP-02,,,None,0
+Batch-169,Powder Preparation,2025-01-04 19:07:00,A,Line-2,OP-15,,,None,0
+Batch-170,Packaging,2025-01-03 07:33:00,B,Line-1,OP-07,,,Cracks,0
+Batch-170,Powder Preparation,2025-01-03 08:17:00,B,Line-4,OP-15,,,None,0
+Batch-170,Raw Material Inspection,2025-01-03 08:29:00,B,Line-3,OP-11,,,None,0
+Batch-170,Machining,2025-01-03 08:48:00,B,Line-3,OP-14,,,Low Magnetic Strength,0
+Batch-170,Sintering,2025-01-03 08:53:00,A,Line-1,OP-17,1136.41,,None,1
+Batch-170,Pressing,2025-01-03 09:22:00,B,Line-3,OP-09,,111.46,None,0
+Batch-171,Pressing,2025-01-02 04:37:00,B,Line-2,OP-13,,114.18,None,0
+Batch-171,Packaging,2025-01-02 05:20:00,C,Line-3,OP-17,,,None,0
+Batch-171,Powder Preparation,2025-01-02 05:52:00,C,Line-1,OP-20,,,Low Magnetic Strength,0
+Batch-171,Magnetization,2025-01-02 06:01:00,B,Line-3,OP-04,,,None,1
+Batch-171,Raw Material Inspection,2025-01-02 06:14:00,A,Line-3,OP-17,,,None,0
+Batch-171,Final Inspection,2025-01-02 06:57:00,C,Line-4,OP-10,,,None,0
+Batch-171,Machining,2025-01-02 07:38:00,C,Line-3,OP-11,,,None,0
+Batch-172,Coating,2025-01-02 13:29:00,B,Line-4,OP-10,,,None,0
+Batch-172,Machining,2025-01-02 13:46:00,C,Line-3,OP-08,,,None,0
+Batch-172,Sintering,2025-01-02 14:07:00,B,Line-4,OP-02,964.89,,None,0
+Batch-172,Packaging,2025-01-02 14:22:00,A,Line-3,OP-03,,,None,0
+Batch-172,Powder Preparation,2025-01-02 14:55:00,A,Line-2,OP-09,,,None,0
+Batch-172,Raw Material Inspection,2025-01-02 15:33:00,B,Line-4,OP-16,,,Low Magnetic Strength,0
+Batch-173,Pressing,2025-01-01 18:39:00,B,Line-2,OP-05,,100.32,Cracks,0
+Batch-173,Raw Material Inspection,2025-01-01 19:08:00,B,Line-2,OP-16,,,Surface Defect,0
+Batch-173,Sintering,2025-01-01 19:47:00,A,Line-4,OP-02,980.95,,Cracks,0
+Batch-173,Packaging,2025-01-01 20:24:00,B,Line-2,OP-20,,,Cracks,0
+Batch-173,Magnetization,2025-01-01 20:57:00,B,Line-2,OP-13,,,None,0
+Batch-173,Machining,2025-01-01 21:06:00,B,Line-1,OP-13,,,None,0
+Batch-173,Coating,2025-01-01 21:25:00,C,Line-2,OP-02,,,None,0
+Batch-173,Final Inspection,2025-01-01 22:05:00,A,Line-4,OP-19,,,None,1
+Batch-174,Sintering,2025-01-03 11:56:00,B,Line-2,OP-02,1079.3,,None,1
+Batch-174,Coating,2025-01-03 12:30:00,C,Line-1,OP-18,,,Surface Defect,0
+Batch-174,Pressing,2025-01-03 12:47:00,B,Line-2,OP-11,,83.02,None,0
+Batch-174,Powder Preparation,2025-01-03 13:14:00,C,Line-3,OP-03,,,None,0
+Batch-174,Packaging,2025-01-03 13:42:00,A,Line-4,OP-04,,,None,0
+Batch-174,Machining,2025-01-03 13:59:00,C,Line-1,OP-02,,,None,0
+Batch-175,Final Inspection,2025-01-01 13:09:00,A,Line-3,OP-15,,,None,1
+Batch-175,Machining,2025-01-01 13:33:00,C,Line-2,OP-02,,,Surface Defect,0
+Batch-175,Packaging,2025-01-01 14:12:00,B,Line-2,OP-11,,,None,0
+Batch-175,Coating,2025-01-01 14:57:00,A,Line-3,OP-01,,,None,0
+Batch-175,Raw Material Inspection,2025-01-01 15:40:00,A,Line-2,OP-09,,,None,0
+Batch-175,Sintering,2025-01-01 15:47:00,B,Line-1,OP-20,983.76,,None,0
+Batch-176,Pressing,2025-01-03 11:31:00,A,Line-4,OP-01,,96.39,None,0
+Batch-176,Final Inspection,2025-01-03 12:02:00,C,Line-2,OP-20,,,Low Magnetic Strength,0
+Batch-176,Packaging,2025-01-03 12:34:00,C,Line-3,OP-15,,,Surface Defect,1
+Batch-176,Machining,2025-01-03 13:10:00,A,Line-2,OP-08,,,Surface Defect,1
+Batch-176,Powder Preparation,2025-01-03 13:40:00,C,Line-2,OP-15,,,None,0
+Batch-176,Magnetization,2025-01-03 13:45:00,B,Line-1,OP-15,,,None,0
+Batch-176,Coating,2025-01-03 14:16:00,C,Line-4,OP-13,,,None,0
+Batch-176,Raw Material Inspection,2025-01-03 15:01:00,C,Line-4,OP-19,,,None,1
+Batch-176,Sintering,2025-01-03 15:33:00,A,Line-2,OP-05,1088.53,,None,0
+Batch-177,Magnetization,2025-01-04 05:33:00,A,Line-3,OP-16,,,None,1
+Batch-177,Pressing,2025-01-04 06:00:00,B,Line-3,OP-11,,110.27,Low Magnetic Strength,0
+Batch-177,Coating,2025-01-04 06:29:00,B,Line-1,OP-02,,,Low Magnetic Strength,0
+Batch-177,Final Inspection,2025-01-04 07:02:00,B,Line-4,OP-02,,,None,0
+Batch-177,Machining,2025-01-04 07:36:00,A,Line-4,OP-14,,,None,1
+Batch-177,Powder Preparation,2025-01-04 08:12:00,A,Line-2,OP-10,,,None,0
+Batch-177,Raw Material Inspection,2025-01-04 08:47:00,C,Line-3,OP-13,,,None,0
+Batch-177,Sintering,2025-01-04 09:16:00,A,Line-2,OP-08,1081.66,,None,1
+Batch-178,Sintering,2025-01-02 18:26:00,B,Line-1,OP-14,935.77,,Dimensional Error,1
+Batch-178,Pressing,2025-01-02 19:11:00,A,Line-4,OP-01,,107.68,None,0
+Batch-178,Magnetization,2025-01-02 19:36:00,A,Line-1,OP-16,,,None,0
+Batch-178,Powder Preparation,2025-01-02 20:13:00,C,Line-4,OP-02,,,None,0
+Batch-178,Machining,2025-01-02 20:44:00,A,Line-2,OP-08,,,None,0
+Batch-178,Packaging,2025-01-02 21:11:00,A,Line-1,OP-04,,,None,0
+Batch-178,Raw Material Inspection,2025-01-02 21:48:00,B,Line-1,OP-06,,,None,0
+Batch-178,Final Inspection,2025-01-02 22:04:00,A,Line-4,OP-06,,,None,0
+Batch-178,Coating,2025-01-02 22:28:00,C,Line-4,OP-14,,,None,0
+Batch-179,Sintering,2025-01-04 07:39:00,A,Line-4,OP-10,1181.24,,Surface Defect,0
+Batch-179,Packaging,2025-01-04 08:17:00,A,Line-3,OP-01,,,Cracks,0
+Batch-179,Raw Material Inspection,2025-01-04 08:51:00,A,Line-3,OP-09,,,None,0
+Batch-179,Final Inspection,2025-01-04 09:21:00,B,Line-1,OP-11,,,None,0
+Batch-179,Machining,2025-01-04 09:37:00,B,Line-4,OP-01,,,None,1
+Batch-179,Magnetization,2025-01-04 09:59:00,B,Line-3,OP-02,,,None,0
+Batch-179,Powder Preparation,2025-01-04 10:41:00,C,Line-3,OP-13,,,None,0
+Batch-179,Pressing,2025-01-04 11:00:00,C,Line-3,OP-13,,117.9,None,0
+Batch-179,Coating,2025-01-04 11:27:00,A,Line-3,OP-04,,,Cracks,1
+Batch-180,Final Inspection,2025-01-01 11:41:00,A,Line-4,OP-10,,,Low Magnetic Strength,1
+Batch-180,Magnetization,2025-01-01 12:07:00,B,Line-2,OP-06,,,Cracks,0
+Batch-180,Sintering,2025-01-01 12:25:00,A,Line-2,OP-12,1187.09,,None,0
+Batch-180,Packaging,2025-01-01 13:06:00,C,Line-2,OP-05,,,Surface Defect,0
+Batch-180,Machining,2025-01-01 13:42:00,A,Line-3,OP-15,,,Cracks,0
+Batch-180,Powder Preparation,2025-01-01 13:52:00,B,Line-2,OP-15,,,None,0
+Batch-180,Raw Material Inspection,2025-01-01 14:34:00,C,Line-4,OP-18,,,None,0
+Batch-180,Coating,2025-01-01 14:56:00,A,Line-2,OP-06,,,None,0
+Batch-181,Powder Preparation,2025-01-04 14:00:00,B,Line-4,OP-04,,,None,0
+Batch-181,Magnetization,2025-01-04 14:18:00,C,Line-1,OP-13,,,None,0
+Batch-181,Final Inspection,2025-01-04 14:40:00,A,Line-4,OP-04,,,None,0
+Batch-181,Machining,2025-01-04 15:22:00,B,Line-4,OP-14,,,None,0
+Batch-181,Sintering,2025-01-04 16:06:00,C,Line-4,OP-09,1193.02,,None,1
+Batch-181,Pressing,2025-01-04 16:43:00,B,Line-2,OP-07,,85.03,Low Magnetic Strength,0
+Batch-182,Pressing,2025-01-04 07:00:00,B,Line-1,OP-02,,115.45,Cracks,0
+Batch-182,Magnetization,2025-01-04 07:09:00,A,Line-1,OP-01,,,None,0
+Batch-182,Machining,2025-01-04 07:44:00,C,Line-4,OP-07,,,None,0
+Batch-182,Powder Preparation,2025-01-04 07:57:00,C,Line-4,OP-05,,,Surface Defect,0
+Batch-182,Sintering,2025-01-04 08:03:00,B,Line-2,OP-07,1198.17,,None,0
+Batch-182,Coating,2025-01-04 08:40:00,A,Line-2,OP-19,,,Cracks,0
+Batch-182,Raw Material Inspection,2025-01-04 09:23:00,C,Line-1,OP-08,,,Low Magnetic Strength,0
+Batch-182,Final Inspection,2025-01-04 10:00:00,C,Line-3,OP-08,,,None,0
+Batch-183,Packaging,2025-01-01 12:04:00,A,Line-3,OP-10,,,None,0
+Batch-183,Raw Material Inspection,2025-01-01 12:24:00,C,Line-2,OP-14,,,Dimensional Error,0
+Batch-183,Final Inspection,2025-01-01 12:30:00,A,Line-3,OP-10,,,None,0
+Batch-183,Powder Preparation,2025-01-01 12:39:00,B,Line-4,OP-08,,,Surface Defect,0
+Batch-183,Pressing,2025-01-01 12:45:00,B,Line-2,OP-19,,88.07,None,0
+Batch-183,Machining,2025-01-01 12:55:00,B,Line-4,OP-06,,,Cracks,0
+Batch-183,Magnetization,2025-01-01 13:22:00,A,Line-1,OP-04,,,None,0
+Batch-183,Coating,2025-01-01 14:05:00,C,Line-1,OP-04,,,Cracks,0
+Batch-184,Final Inspection,2025-01-04 01:10:00,C,Line-1,OP-01,,,None,0
+Batch-184,Machining,2025-01-04 01:51:00,B,Line-1,OP-16,,,None,0
+Batch-184,Packaging,2025-01-04 02:25:00,B,Line-4,OP-07,,,Dimensional Error,0
+Batch-184,Pressing,2025-01-04 03:01:00,B,Line-1,OP-06,,102.26,None,0
+Batch-184,Sintering,2025-01-04 03:35:00,C,Line-4,OP-04,1153.83,,Dimensional Error,0
+Batch-184,Powder Preparation,2025-01-04 04:04:00,C,Line-1,OP-09,,,None,0
+Batch-185,Raw Material Inspection,2025-01-03 00:02:00,C,Line-1,OP-07,,,Cracks,0
+Batch-185,Magnetization,2025-01-03 00:37:00,A,Line-4,OP-03,,,None,1
+Batch-185,Final Inspection,2025-01-03 00:51:00,B,Line-1,OP-16,,,None,1
+Batch-185,Powder Preparation,2025-01-03 01:04:00,B,Line-1,OP-18,,,Dimensional Error,0
+Batch-185,Packaging,2025-01-03 01:14:00,C,Line-1,OP-05,,,None,0
+Batch-185,Machining,2025-01-03 01:49:00,C,Line-3,OP-04,,,None,0
+Batch-186,Machining,2025-01-04 03:46:00,C,Line-1,OP-04,,,None,0
+Batch-186,Raw Material Inspection,2025-01-04 04:01:00,B,Line-3,OP-11,,,None,0
+Batch-186,Powder Preparation,2025-01-04 04:19:00,A,Line-3,OP-09,,,None,1
+Batch-186,Final Inspection,2025-01-04 04:31:00,C,Line-4,OP-18,,,None,0
+Batch-186,Packaging,2025-01-04 04:55:00,B,Line-2,OP-20,,,Cracks,0
+Batch-186,Magnetization,2025-01-04 05:10:00,C,Line-1,OP-03,,,Dimensional Error,0
+Batch-187,Machining,2025-01-02 01:05:00,C,Line-4,OP-01,,,None,0
+Batch-187,Sintering,2025-01-02 01:30:00,B,Line-2,OP-12,996.65,,None,0
+Batch-187,Coating,2025-01-02 01:45:00,B,Line-1,OP-16,,,Surface Defect,0
+Batch-187,Magnetization,2025-01-02 02:25:00,C,Line-1,OP-17,,,None,0
+Batch-187,Powder Preparation,2025-01-02 02:59:00,B,Line-4,OP-20,,,None,0
+Batch-187,Raw Material Inspection,2025-01-02 03:13:00,A,Line-1,OP-04,,,Low Magnetic Strength,0
+Batch-187,Packaging,2025-01-02 03:39:00,C,Line-1,OP-02,,,Low Magnetic Strength,1
+Batch-188,Raw Material Inspection,2025-01-02 09:04:00,C,Line-2,OP-18,,,None,0
+Batch-188,Sintering,2025-01-02 09:25:00,A,Line-3,OP-04,1012.69,,None,0
+Batch-188,Packaging,2025-01-02 09:55:00,A,Line-3,OP-20,,,Low Magnetic Strength,0
+Batch-188,Coating,2025-01-02 10:08:00,C,Line-1,OP-14,,,None,1
+Batch-188,Magnetization,2025-01-02 10:29:00,B,Line-4,OP-10,,,None,0
+Batch-188,Machining,2025-01-02 10:36:00,B,Line-1,OP-08,,,None,0
+Batch-189,Powder Preparation,2025-01-02 10:41:00,B,Line-1,OP-01,,,Low Magnetic Strength,0
+Batch-189,Sintering,2025-01-02 11:16:00,A,Line-4,OP-16,934.61,,None,0
+Batch-189,Raw Material Inspection,2025-01-02 11:27:00,B,Line-4,OP-06,,,Dimensional Error,0
+Batch-189,Magnetization,2025-01-02 11:42:00,A,Line-3,OP-08,,,Cracks,0
+Batch-189,Machining,2025-01-02 12:08:00,B,Line-3,OP-14,,,Low Magnetic Strength,0
+Batch-189,Pressing,2025-01-02 12:42:00,C,Line-4,OP-08,,91.28,Dimensional Error,0
+Batch-189,Packaging,2025-01-02 13:09:00,A,Line-3,OP-05,,,Cracks,0
+Batch-189,Coating,2025-01-02 13:22:00,B,Line-3,OP-03,,,Cracks,0
+Batch-189,Final Inspection,2025-01-02 13:59:00,B,Line-2,OP-01,,,Low Magnetic Strength,1
+Batch-190,Machining,2025-01-04 03:34:00,C,Line-2,OP-10,,,None,0
+Batch-190,Packaging,2025-01-04 04:04:00,A,Line-3,OP-07,,,None,0
+Batch-190,Sintering,2025-01-04 04:18:00,C,Line-3,OP-03,1000.95,,Cracks,0
+Batch-190,Raw Material Inspection,2025-01-04 04:44:00,B,Line-4,OP-20,,,None,0
+Batch-190,Powder Preparation,2025-01-04 05:01:00,C,Line-1,OP-01,,,None,0
+Batch-190,Final Inspection,2025-01-04 05:36:00,B,Line-3,OP-19,,,None,0
+Batch-190,Magnetization,2025-01-04 05:51:00,A,Line-2,OP-01,,,None,0
+Batch-190,Coating,2025-01-04 06:22:00,B,Line-3,OP-04,,,None,0
+Batch-191,Machining,2025-01-04 12:22:00,A,Line-1,OP-06,,,None,0
+Batch-191,Pressing,2025-01-04 12:32:00,C,Line-2,OP-13,,106.15,None,0
+Batch-191,Powder Preparation,2025-01-04 12:46:00,B,Line-2,OP-13,,,None,1
+Batch-191,Coating,2025-01-04 13:12:00,C,Line-4,OP-01,,,None,0
+Batch-191,Magnetization,2025-01-04 13:39:00,A,Line-4,OP-07,,,Cracks,0
+Batch-191,Raw Material Inspection,2025-01-04 14:16:00,B,Line-2,OP-13,,,Low Magnetic Strength,0
+Batch-191,Final Inspection,2025-01-04 14:57:00,A,Line-1,OP-16,,,None,0
+Batch-192,Raw Material Inspection,2025-01-02 01:10:00,C,Line-2,OP-11,,,None,0
+Batch-192,Machining,2025-01-02 01:17:00,B,Line-2,OP-16,,,Low Magnetic Strength,0
+Batch-192,Packaging,2025-01-02 01:47:00,C,Line-3,OP-03,,,None,0
+Batch-192,Final Inspection,2025-01-02 02:06:00,B,Line-2,OP-07,,,None,0
+Batch-192,Sintering,2025-01-02 02:19:00,A,Line-3,OP-16,987.43,,None,0
+Batch-192,Coating,2025-01-02 02:30:00,C,Line-1,OP-03,,,Dimensional Error,0
+Batch-192,Pressing,2025-01-02 02:54:00,B,Line-4,OP-17,,103.13,None,0
+Batch-192,Magnetization,2025-01-02 03:13:00,C,Line-2,OP-09,,,None,0
+Batch-192,Powder Preparation,2025-01-02 03:42:00,B,Line-1,OP-10,,,None,0
+Batch-193,Powder Preparation,2025-01-01 13:43:00,A,Line-4,OP-05,,,None,0
+Batch-193,Magnetization,2025-01-01 14:10:00,A,Line-1,OP-07,,,None,0
+Batch-193,Raw Material Inspection,2025-01-01 14:21:00,B,Line-4,OP-19,,,None,0
+Batch-193,Final Inspection,2025-01-01 14:45:00,A,Line-1,OP-15,,,None,0
+Batch-193,Pressing,2025-01-01 15:11:00,C,Line-1,OP-05,,85.45,None,0
+Batch-193,Coating,2025-01-01 15:22:00,C,Line-1,OP-09,,,None,0
+Batch-193,Packaging,2025-01-01 15:55:00,B,Line-4,OP-07,,,None,0
+Batch-193,Sintering,2025-01-01 16:03:00,B,Line-2,OP-05,951.74,,None,0
+Batch-194,Packaging,2025-01-01 19:11:00,A,Line-4,OP-19,,,None,0
+Batch-194,Sintering,2025-01-01 19:36:00,B,Line-2,OP-12,1020.39,,None,0
+Batch-194,Powder Preparation,2025-01-01 19:42:00,B,Line-3,OP-01,,,Cracks,0
+Batch-194,Magnetization,2025-01-01 19:54:00,C,Line-2,OP-13,,,Dimensional Error,0
+Batch-194,Final Inspection,2025-01-01 20:11:00,C,Line-1,OP-09,,,None,0
+Batch-194,Pressing,2025-01-01 20:19:00,A,Line-3,OP-03,,97.95,None,0
+Batch-194,Machining,2025-01-01 20:48:00,A,Line-3,OP-16,,,None,0
+Batch-194,Coating,2025-01-01 20:56:00,B,Line-4,OP-09,,,None,1
+Batch-194,Raw Material Inspection,2025-01-01 21:38:00,C,Line-2,OP-14,,,None,0
+Batch-195,Powder Preparation,2025-01-02 00:50:00,C,Line-3,OP-05,,,None,0
+Batch-195,Raw Material Inspection,2025-01-02 01:03:00,A,Line-1,OP-10,,,None,0
+Batch-195,Packaging,2025-01-02 01:27:00,A,Line-4,OP-05,,,None,0
+Batch-195,Machining,2025-01-02 01:36:00,C,Line-4,OP-14,,,None,0
+Batch-195,Magnetization,2025-01-02 02:02:00,A,Line-2,OP-02,,,None,0
+Batch-195,Pressing,2025-01-02 02:46:00,A,Line-4,OP-04,,85.93,None,0
+Batch-195,Final Inspection,2025-01-02 03:06:00,B,Line-4,OP-06,,,None,0
+Batch-195,Sintering,2025-01-02 03:42:00,C,Line-4,OP-09,1139.77,,Dimensional Error,1
+Batch-196,Machining,2025-01-02 08:50:00,B,Line-3,OP-15,,,None,1
+Batch-196,Packaging,2025-01-02 09:27:00,C,Line-2,OP-17,,,None,0
+Batch-196,Raw Material Inspection,2025-01-02 10:03:00,C,Line-1,OP-06,,,Cracks,0
+Batch-196,Pressing,2025-01-02 10:48:00,C,Line-4,OP-18,,107.88,None,0
+Batch-196,Magnetization,2025-01-02 11:23:00,B,Line-4,OP-03,,,Cracks,0
+Batch-196,Powder Preparation,2025-01-02 11:50:00,C,Line-4,OP-10,,,None,0
+Batch-196,Coating,2025-01-02 12:01:00,B,Line-1,OP-05,,,None,0
+Batch-197,Packaging,2025-01-04 00:39:00,C,Line-3,OP-12,,,None,0
+Batch-197,Raw Material Inspection,2025-01-04 01:03:00,A,Line-4,OP-19,,,None,0
+Batch-197,Coating,2025-01-04 01:37:00,B,Line-1,OP-03,,,None,1
+Batch-197,Final Inspection,2025-01-04 01:54:00,C,Line-2,OP-18,,,None,0
+Batch-197,Powder Preparation,2025-01-04 02:06:00,A,Line-3,OP-06,,,None,0
+Batch-197,Pressing,2025-01-04 02:13:00,A,Line-1,OP-11,,113.08,None,0
+Batch-197,Magnetization,2025-01-04 02:41:00,A,Line-2,OP-03,,,Dimensional Error,0
+Batch-197,Machining,2025-01-04 03:05:00,C,Line-2,OP-14,,,None,0
+Batch-198,Raw Material Inspection,2025-01-03 07:18:00,B,Line-4,OP-15,,,None,1
+Batch-198,Coating,2025-01-03 07:26:00,C,Line-4,OP-18,,,Surface Defect,0
+Batch-198,Machining,2025-01-03 08:05:00,B,Line-1,OP-16,,,None,0
+Batch-198,Sintering,2025-01-03 08:20:00,C,Line-2,OP-13,987.82,,None,0
+Batch-198,Powder Preparation,2025-01-03 08:49:00,A,Line-4,OP-08,,,Surface Defect,0
+Batch-198,Packaging,2025-01-03 09:19:00,B,Line-3,OP-11,,,None,1
+Batch-198,Magnetization,2025-01-03 09:37:00,A,Line-2,OP-16,,,Surface Defect,0
+Batch-198,Pressing,2025-01-03 09:47:00,A,Line-1,OP-15,,90.37,Cracks,0
+Batch-199,Final Inspection,2025-01-04 16:27:00,B,Line-1,OP-11,,,None,0
+Batch-199,Pressing,2025-01-04 16:33:00,B,Line-2,OP-10,,85.97,Cracks,0
+Batch-199,Packaging,2025-01-04 17:12:00,B,Line-1,OP-16,,,None,0
+Batch-199,Machining,2025-01-04 17:51:00,B,Line-1,OP-01,,,None,0
+Batch-199,Sintering,2025-01-04 18:10:00,B,Line-1,OP-10,1168.01,,Low Magnetic Strength,0
+Batch-199,Raw Material Inspection,2025-01-04 18:16:00,A,Line-4,OP-15,,,None,0
+Batch-199,Powder Preparation,2025-01-04 18:52:00,B,Line-3,OP-10,,,None,0
+Batch-200,Sintering,2025-01-01 15:56:00,A,Line-2,OP-08,1143.51,,None,1
+Batch-200,Machining,2025-01-01 16:30:00,A,Line-3,OP-02,,,None,0
+Batch-200,Powder Preparation,2025-01-01 16:38:00,A,Line-1,OP-11,,,Surface Defect,0
+Batch-200,Packaging,2025-01-01 17:04:00,C,Line-3,OP-16,,,None,0
+Batch-200,Coating,2025-01-01 17:40:00,A,Line-3,OP-19,,,None,0
+Batch-200,Magnetization,2025-01-01 18:18:00,C,Line-3,OP-11,,,None,0
+Batch-200,Final Inspection,2025-01-01 18:58:00,B,Line-4,OP-16,,,None,0
+Batch-200,Raw Material Inspection,2025-01-01 19:42:00,C,Line-1,OP-03,,,None,0
